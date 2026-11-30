@@ -9288,13 +9288,22 @@
     "label": {
       "transparent": {
         "text": {
-          "value": "{core.brand-30.300}",
+          "value": "{core.brand-30.700}",
           "type": "color",
           "description": "Lootboxes"
         },
         "fill": {
-          "value": "{core.brand-30.a10}",
+          "value": "{core.brand-30.500}",
           "type": "color",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "type": "alpha",
+                "value": "0.15",
+                "space": "lch"
+              }
+            }
+          },
           "description": "Lootboxes"
         }
       },

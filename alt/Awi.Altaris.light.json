@@ -107,6 +107,10 @@
         "value": "110%",
         "type": "lineHeights"
       }
+    },
+    "row": {
+      "value": "100%",
+      "type": "lineHeights"
     }
   },
   "button": {

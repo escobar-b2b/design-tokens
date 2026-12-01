@@ -3376,6 +3376,16 @@
           }
         }
       }
+    },
+    "achivments": {
+      "first-block": {
+        "border": {
+          "secondary": {
+            "value": "{core.brand-60.a15}",
+            "type": "color"
+          }
+        }
+      }
     }
   },
   "heading": {

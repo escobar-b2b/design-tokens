@@ -112,7 +112,7 @@
   "button": {
     "height": {
       "sm": {
-        "value": "{size.500}",
+        "value": "{size.400}",
         "type": "sizing"
       },
       "md": {

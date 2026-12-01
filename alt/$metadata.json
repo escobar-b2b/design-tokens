@@ -1,11 +1,8 @@
 {
   "tokenSetOrder": [
-    "Awi.Altaris",
     "Awi.Altaris_refactoring",
     "Altaris.preset.joker_refactoring",
-    "Awi.Altaris.light",
     "Awi.Altaris.light_refactoring",
-    "Altaris.preset.joker",
     "Altaris.preset.default",
     "Altaris.preset.default_light"
   ]

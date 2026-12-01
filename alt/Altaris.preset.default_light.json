@@ -2399,6 +2399,27 @@
             }
           }
         }
+      },
+      "info": {
+        "500": {
+          "value": "{core.brand-preset.validation.info}",
+          "type": "color",
+          "description": "Secondary.yellow 300"
+        },
+        "600": {
+          "value": "{core.brand-preset.validation.info}",
+          "type": "color",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "type": "darken",
+                "value": "0.1",
+                "space": "lch"
+              }
+            }
+          },
+          "description": "Secondary.yellow 300"
+        }
       }
     },
     "brand-10": {

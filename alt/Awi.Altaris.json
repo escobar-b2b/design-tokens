@@ -698,7 +698,7 @@
       },
       "warning": {
         "value": {
-          "color": "{semantic.status.warning.icon.primary}",
+          "color": "{semantic.status.warning.border.primary}",
           "width": "{depth.50}",
           "style": "solid"
         },
@@ -2373,16 +2373,25 @@
             "type": "color"
           },
           "hover": {
-            "value": "{semantic.background.brand.secondary.hover}",
+            "value": "{core.brand-30.300}",
             "type": "color"
           },
           "active": {
-            "value": "{semantic.background.brand.secondary.active}",
+            "value": "{core.brand-30.600}",
             "type": "color"
           },
           "disabled": {
-            "value": "{semantic.background.brand.secondary.disabled}",
-            "type": "color"
+            "value": "{core.brand-30.700}",
+            "type": "color",
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "0.7",
+                  "space": "lch"
+                }
+              }
+            }
           }
         },
         "text": {
@@ -8343,6 +8352,13 @@
             "type": "color",
             "description": "emphasizing"
           }
+        },
+        "border": {
+          "primary": {
+            "value": "{core.validation.warning.500}",
+            "type": "color",
+            "description": "emphasizing"
+          }
         }
       },
       "success": {
@@ -8366,6 +8382,13 @@
           }
         },
         "icon": {
+          "primary": {
+            "value": "{core.validation.success.500}",
+            "type": "color",
+            "description": "emphasizing"
+          }
+        },
+        "border": {
           "primary": {
             "value": "{core.validation.success.500}",
             "type": "color",
@@ -8395,6 +8418,12 @@
             "value": "{core.validation.danger.500}",
             "type": "color"
           }
+        },
+        "border": {
+          "primary": {
+            "value": "{core.validation.danger.500}",
+            "type": "color"
+          }
         }
       },
       "info": {
@@ -8419,6 +8448,12 @@
           }
         },
         "icon": {
+          "primary": {
+            "value": "{core.validation.info.600}",
+            "type": "color"
+          }
+        },
+        "border": {
           "primary": {
             "value": "{core.validation.info.600}",
             "type": "color"

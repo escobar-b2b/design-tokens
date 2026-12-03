@@ -6528,6 +6528,20 @@
         "value": "{core.brand-60.a15}",
         "type": "color",
         "description": "text input 2"
+      },
+      "slate-6": {
+        "value": "{core.brand-60.300}",
+        "type": "color",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "type": "alpha",
+              "value": "0.2",
+              "space": "lch"
+            }
+          }
+        },
+        "description": "text input 2"
       }
     },
     "gradients": {

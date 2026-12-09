@@ -6531,6 +6531,15 @@
           "lineHeight": "{line-height.row}"
         },
         "type": "typography"
+      },
+      "sm-strong": {
+        "value": {
+          "fontFamily": "{main}",
+          "fontWeight": "{text.strong}",
+          "fontSize": "{font-size.main.sm}",
+          "lineHeight": "{line-height.row}"
+        },
+        "type": "typography"
       }
     }
   },

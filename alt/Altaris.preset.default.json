@@ -307,29 +307,11 @@
       "type": "typography"
     },
     "single-line": {
-      "ml-strong": {
-        "value": {
-          "fontFamily": "{main}",
-          "fontWeight": "{text.strong}",
-          "fontSize": "{font-size.main.ml}",
-          "lineHeight": "{line-height.row}"
-        },
-        "type": "typography"
-      },
       "ml": {
         "value": {
           "fontFamily": "{main}",
           "fontWeight": "{text.normal}",
           "fontSize": "{font-size.main.ml}",
-          "lineHeight": "{line-height.row}"
-        },
-        "type": "typography"
-      },
-      "sm-strong": {
-        "value": {
-          "fontFamily": "{main}",
-          "fontWeight": "{text.strong}",
-          "fontSize": "{font-size.main.sm}",
           "lineHeight": "{line-height.row}"
         },
         "type": "typography"
@@ -2494,11 +2476,6 @@
       }
     },
     "additionals": {
-      "3": {
-        "value": "#05C0A5",
-        "type": "color",
-        "description": "pending"
-      },
       "silver": {
         "value": "#A4AEC8",
         "type": "color",
@@ -2521,16 +2498,6 @@
       },
       "pending": {
         "value": "#E5BF00",
-        "type": "color",
-        "description": "pending"
-      },
-      "button-gradient": {
-        "value": "#A1003D",
-        "type": "color",
-        "description": "pending"
-      },
-      "gradient": {
-        "value": "#8d0036",
         "type": "color",
         "description": "pending"
       }
@@ -3122,20 +3089,6 @@
         "fill": {
           "value": "{core.brand-60.700}",
           "type": "color"
-        }
-      },
-      "extender": {
-        "elipce": {
-          "fill": {
-            "default": {
-              "value": "linear-gradient(180deg, {core.brand-60.a0} 0%, {core.brand-60.900} 100%)",
-              "type": "color"
-            },
-            "hover": {
-              "value": "linear-gradient(180deg, {core.brand-60.a0} 0%, {core.brand-60.800} 100%)",
-              "type": "color"
-            }
-          }
         }
       }
     },

@@ -2065,19 +2065,6 @@
           }
         ],
         "type": "boxShadow"
-      },
-      "button": {
-        "value": [
-          {
-            "x": "0",
-            "y": "0",
-            "blur": "0",
-            "spread": "0",
-            "color": "{core.white.a0}",
-            "type": "dropShadow"
-          }
-        ],
-        "type": "boxShadow"
       }
     },
     "deals": {
@@ -3145,10 +3132,6 @@
             "get": {
               "value": "{core.white.a0}",
               "type": "color"
-            },
-            "hover": {
-              "value": "{core.white.a8}",
-              "type": "color"
             }
           },
           "border": {
@@ -3203,16 +3186,6 @@
             "value": "{core.brand-60.a15}",
             "type": "color"
           }
-        }
-      },
-      "chips": {
-        "active": {
-          "value": "{core.brand-60.600}",
-          "type": "color"
-        },
-        "default": {
-          "value": "{core.brand-60.a15}",
-          "type": "color"
         }
       }
     },
@@ -5099,26 +5072,6 @@
                 "value": "{semantic.text.default.primary}",
                 "type": "color"
               }
-            },
-            "icon": {
-              "active": {
-                "value": "{core.white.a100}",
-                "type": "color"
-              },
-              "default": {
-                "value": "{core.brand-60.400}",
-                "type": "color"
-              }
-            },
-            "bg": {
-              "active": {
-                "value": "{core.brand-60.500}",
-                "type": "color"
-              },
-              "default": {
-                "value": "{core.brand-60.700}",
-                "type": "color"
-              }
             }
           }
         },
@@ -5184,10 +5137,6 @@
               "value": "{core.brand-60.400}",
               "type": "color"
             },
-            "favorite": {
-              "value": "{core.brand-30.500}",
-              "type": "color"
-            },
             "hover-active": {
               "value": "{core.white.a100}",
               "type": "color"
@@ -5200,12 +5149,6 @@
             },
             "hover-active": {
               "value": "{core.brand-60.500}",
-              "type": "color"
-            }
-          },
-          "border": {
-            "border-active-state": {
-              "value": "{core.brand-30.500}",
               "type": "color"
             }
           }
@@ -5402,16 +5345,6 @@
           "hover": {
             "value": "linear-gradient(180deg, rgba(24, 40, 44, 0) 0%, #18282C 100%)",
             "type": "color"
-          },
-          "fill": {
-            "default": {
-              "value": "linear-gradient(180deg, {core.brand-60.800a0} 0%, {core.brand-60.800} 100%)",
-              "type": "color"
-            },
-            "hover": {
-              "value": "linear-gradient(180deg, rgba(34, 59, 66, 0.00) 0%, #223B42 100%)",
-              "type": "color"
-            }
           }
         }
       },
@@ -5427,10 +5360,6 @@
           },
           "active": {
             "value": "{core.brand-30.500}",
-            "type": "color"
-          },
-          "active2": {
-            "value": "{core.white.a100}",
             "type": "color"
           }
         },
@@ -5504,10 +5433,6 @@
             "type": "color"
           },
           "active": {
-            "value": "{core.brand-30.500}",
-            "type": "color"
-          },
-          "hover-active": {
             "value": "{core.brand-30.500}",
             "type": "color"
           },
@@ -7017,14 +6942,6 @@
         "default": {
           "value": "{core.brand-60.200}",
           "type": "color"
-        },
-        "disabled": {
-          "value": "{semantic.text.default.tertiary}",
-          "type": "color"
-        },
-        "hover": {
-          "value": "{semantic.text.brand.primary}",
-          "type": "color"
         }
       }
     },
@@ -7053,42 +6970,6 @@
         },
         "fill": {
           "value": "{core.brand-30.a8}",
-          "type": "color",
-          "description": "Lootboxes"
-        }
-      },
-      "primary": {
-        "text": {
-          "value": "{core.brand-10.50}",
-          "type": "color",
-          "description": "Lootboxes"
-        },
-        "fill": {
-          "value": "{core.brand-10.500}",
-          "type": "color",
-          "description": "Lootboxes"
-        }
-      },
-      "secondary": {
-        "text": {
-          "value": "{core.brand-60.900}",
-          "type": "color",
-          "description": "Lootboxes"
-        },
-        "fill": {
-          "value": "{core.brand-30.500}",
-          "type": "color",
-          "description": "Lootboxes"
-        }
-      },
-      "tertiary": {
-        "text": {
-          "value": "{core.brand-60.900}",
-          "type": "color",
-          "description": "Lootboxes"
-        },
-        "fill": {
-          "value": "{core.brand-60.400}",
           "type": "color",
           "description": "Lootboxes"
         }
@@ -7618,29 +7499,11 @@
       "type": "typography"
     },
     "single-line": {
-      "ml-strong": {
-        "value": {
-          "fontFamily": "{main}",
-          "fontWeight": "{text.strong}",
-          "fontSize": "{font-size.main.ml}",
-          "lineHeight": "{line-height.row}"
-        },
-        "type": "typography"
-      },
       "ml": {
         "value": {
           "fontFamily": "{main}",
           "fontWeight": "{text.normal}",
           "fontSize": "{font-size.main.ml}",
-          "lineHeight": "{line-height.row}"
-        },
-        "type": "typography"
-      },
-      "sm-strong": {
-        "value": {
-          "fontFamily": "{main}",
-          "fontWeight": "{text.strong}",
-          "fontSize": "{font-size.main.sm}",
           "lineHeight": "{line-height.row}"
         },
         "type": "typography"
@@ -10507,11 +10370,6 @@
       }
     },
     "additionals": {
-      "3": {
-        "value": "#05C0A5",
-        "type": "color",
-        "description": "pending"
-      },
       "silver": {
         "value": "#96A0A9",
         "type": "color",
@@ -10534,16 +10392,6 @@
       },
       "pending": {
         "value": "#E5A704",
-        "type": "color",
-        "description": "pending"
-      },
-      "button-gradient": {
-        "value": "#A1003D",
-        "type": "color",
-        "description": "pending"
-      },
-      "gradient": {
-        "value": "#8d0036",
         "type": "color",
         "description": "pending"
       }

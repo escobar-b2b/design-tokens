@@ -7830,6 +7830,11 @@
         "tertiary": {
           "value": "{core.grey.400}",
           "type": "color"
+        },
+        "muted": {
+          "type": "color",
+          "value": "{core.grey.400}",
+          "description": "Приглушений текст: підписи, лейбли полів, неактивні пункти"
         }
       },
       "brand": {
@@ -7892,6 +7897,13 @@
         "accent": {
           "value": "{core.brand-10.600}",
           "type": "color"
+        }
+      },
+      "inverse": {
+        "primary": {
+          "type": "color",
+          "value": "{core.grey.700}",
+          "description": "Темний текст на світлих плашках (тултіп, стікі-нотифікація, таймер)"
         }
       },
       "danger": {

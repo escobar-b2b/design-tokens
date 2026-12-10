@@ -6435,7 +6435,7 @@
         "description": "gradients.yellow 50"
       },
       "2": {
-        "value": "linear-gradient(103deg, #87681E 2%, #33333B 96%)",
+        "value": "linear-gradient(103deg, {core.brand-30.700} 2%, {core.grey.800} 96%)",
         "type": "color",
         "description": "gradients.yellow 200"
       },
@@ -6455,64 +6455,82 @@
         "description": "gradients.orange 600"
       },
       "6": {
-        "value": "linear-gradient(180deg, rgba(245, 190, 61, 0.00) 0%, #F3BC3F 100%), linear-gradient(180deg, #FED234 0%, rgba(243, 192, 73, 0.00) 100%)",
+        "value": "linear-gradient(180deg, {core.brand-30.500} 0%, {core.brand-30.600} 100%)",
         "type": "color",
         "description": "gradients.Border button"
       },
       "7": {
-        "value": "rgba(40, 40, 51, 0.85)",
+        "value": "{core.brand-60.700}",
         "type": "color",
-        "description": "gradients.Brown"
+        "description": "no used",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "type": "alpha",
+              "value": "0.85",
+              "space": "lch"
+            }
+          }
+        }
       },
       "8": {
-        "value": "linear-gradient(180deg, #2E2E3F 0%, #252533 100%)",
+        "value": "linear-gradient(180deg, {core.brand-60.700} 0%, {core.brand-60.800} 100%)",
         "type": "color",
         "description": "gradients.Brown 550"
       },
       "9": {
-        "value": "{core.brand-60.500a12}",
+        "value": "{core.brand-60.700}",
         "type": "color",
-        "description": "+ "
+        "description": "+ ",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "type": "alpha",
+              "value": "0.5",
+              "space": "lch"
+            }
+          }
+        }
       },
       "10": {
-        "value": "linear-gradient(180deg, #D1021B 0%, #A71023 100%)",
+        "value": "linear-gradient(180deg, {core.brand-10.600} 0%, {core.brand-10.700} 100%)",
         "type": "color",
         "description": "+gradients.Emerald 600"
       },
       "11": {
-        "value": "rgba(38, 38, 60, 0.50)",
+        "value": "{core.brand-60.900}",
         "type": "color",
         "description": "+gradients.Black 600"
       },
       "12": {
-        "value": "radial-gradient(50% 50% at 50% 50%, rgba(227, 227, 237, 0.15) 0%, rgba(227, 227, 237, 0.00) 100%)",
+        "value": "radial-gradient(50% 50% at 50% 50%, {core.brand-60.a30} 0%, {core.brand-60.a0} 100%)",
         "type": "color",
         "description": "gradients.Radial"
       }
     },
     "background": {
       "1": {
-        "value": "#1C1548",
+        "value": "{core.brand-60.800}",
         "type": "color",
-        "description": "basic.sand 900"
+        "description": "not used\nold #1C1548\n"
       },
       "2": {
-        "value": "{core.brand-60.800}",
+        "value": "{core.brand-60.700}",
         "type": "color",
         "description": "basic.replaceable.sand 1100"
       },
       "3": {
-        "value": "#3D3B4F",
+        "value": "{core.brand-60.700}",
         "type": "color",
-        "description": "+gradient.yellow 50"
+        "description": "not used\n#3D3B4F\n"
       },
       "4": {
-        "value": "#060423",
+        "value": "{core.brand-60.900}",
         "type": "color",
-        "description": "gradient.Black 600"
+        "description": "not used\ngradient.Black 600\nold #060423\n"
       },
       "5": {
-        "value": "#191924",
+        "value": "{core.brand-60.800}",
         "type": "color",
         "description": "menu"
       },
@@ -6521,7 +6539,7 @@
         "type": "color"
       },
       "slate-1": {
-        "value": "{core.grey.a15}",
+        "value": "{core.white.a8}",
         "type": "color",
         "description": "text input 1"
       },
@@ -6531,7 +6549,7 @@
         "description": "text input 2"
       },
       "slate-on-card": {
-        "value": "rgba(25, 25, 36, 0.30)",
+        "value": "{core.brand-60.900a30}",
         "type": "color",
         "description": "should be used as a surface color for text, labels"
       },

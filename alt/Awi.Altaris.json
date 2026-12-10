@@ -44,7 +44,7 @@
   "line-height": {
     "main": {
       "sm": {
-        "value": "132%",
+        "value": "131%",
         "type": "lineHeights"
       },
       "lg": {
@@ -5929,8 +5929,8 @@
       "value": {
         "fontFamily": "{main}",
         "fontWeight": "{text.normal}",
-        "fontSize": "{font-size.main.lg}",
-        "lineHeight": "{line-height.main.sm}"
+        "fontSize": "{font-size.main.ml}",
+        "lineHeight": "{line-height.main.lg}"
       },
       "type": "typography"
     },
@@ -5938,8 +5938,8 @@
       "value": {
         "fontFamily": "{main}",
         "fontWeight": "{text.stronger}",
-        "fontSize": "{font-size.main.lg}",
-        "lineHeight": "{line-height.main.sm}"
+        "fontSize": "{font-size.main.ml}",
+        "lineHeight": "{line-height.main.lg}"
       },
       "type": "typography"
     },
@@ -6000,24 +6000,12 @@
       },
       "type": "typography"
     },
-    "normal": {
-      "value": "{Regular}",
-      "type": "fontWeights"
-    },
-    "strong": {
-      "value": "{Medium}",
-      "type": "fontWeights"
-    },
-    "stronger": {
-      "value": "{Bold}",
-      "type": "fontWeights"
-    },
     "lg-strong": {
       "value": {
         "fontFamily": "{main}",
         "fontWeight": "{text.strong}",
-        "fontSize": "{font-size.main.lg}",
-        "lineHeight": "{line-height.main.sm}"
+        "fontSize": "{font-size.main.ml}",
+        "lineHeight": "{line-height.main.lg}"
       },
       "type": "typography"
     },
@@ -6079,11 +6067,11 @@
     "xl": {
       "value": {
         "fontFamily": "{accent}",
-        "fontWeight": "{Expanded}",
-        "fontSize": "{font-size.accent.md}",
+        "fontWeight": "{Bold}",
+        "fontSize": "{font-size.accent.lg}",
         "lineHeight": "{line-height.accent.sm}",
         "textCase": "{text-case.none}",
-        "letterSpacing": "0%"
+        "letterSpacing": "-0.56px"
       },
       "type": "typography"
     },
@@ -6177,8 +6165,8 @@
     },
     "md": {
       "value": {
-        "fontFamily": "{main}",
-        "fontWeight": "{text.strong}",
+        "fontFamily": "{accent}",
+        "fontWeight": "{Bold}",
         "fontSize": "{font-size.accent.sm}",
         "lineHeight": "{line-height.accent.lg}",
         "letterSpacing": "0%",
@@ -6188,8 +6176,8 @@
     },
     "sm": {
       "value": {
-        "fontFamily": "{main}",
-        "fontWeight": "{text.strong}",
+        "fontFamily": "{accent}",
+        "fontWeight": "{Bold}",
         "fontSize": "{font-size.main.lg}",
         "lineHeight": "{line-height.accent.sm}",
         "textCase": "{text-case.none}",
@@ -6243,7 +6231,7 @@
               "fontWeight": "{Bold}",
               "textCase": "{text-case.uppercase}",
               "letterSpacing": "-2%",
-              "lineHeight": "{line-height.accent.sm}",
+              "lineHeight": "{line-height.accent.lg}",
               "fontSize": "36px"
             },
             "type": "typography"
@@ -6320,7 +6308,7 @@
         "fontFamily": "{main}",
         "fontWeight": "{text.stronger}",
         "fontSize": "16px",
-        "lineHeight": "{line-height.accent.lg}",
+        "lineHeight": "{line-height.main.sm}",
         "textCase": "{text-case.uppercase}",
         "letterSpacing": "3%"
       },
@@ -6354,73 +6342,14 @@
         "description": "replaceble.white 8%\n"
       }
     },
-    "brand-60": {
-      "a80": {
-        "value": "rgba(142, 142, 185, 0.80)",
-        "type": "color"
-      },
-      "900a60": {
-        "value": "rgba(6,9,10,0.6)",
-        "type": "color"
-      }
-    },
     "brand-30": {
-      "a25": {
-        "value": "rgba(255, 234, 127, 0.25)",
-        "type": "color"
-      },
       "a50": {
         "value": "rgba(255, 234, 127, 0.5)",
         "type": "color"
       }
     },
     "red": {
-      "50": {
-        "value": "{core.white.a0}",
-        "type": "color",
-        "description": "Secondary.red 500"
-      },
-      "100": {
-        "value": "{core.white.a0}",
-        "type": "color",
-        "description": "Secondary.red 500"
-      },
-      "200": {
-        "value": "{core.white.a0}",
-        "type": "color",
-        "description": "Secondary.red 500"
-      },
-      "300": {
-        "value": "{core.white.a0}",
-        "type": "color",
-        "description": "Secondary.red 500"
-      },
-      "400": {
-        "value": "{core.white.a0}",
-        "type": "color",
-        "description": "Secondary.red 500"
-      },
       "500": {
-        "value": "{core.white.a0}",
-        "type": "color",
-        "description": "Secondary.red 500"
-      },
-      "600": {
-        "value": "{core.white.a0}",
-        "type": "color",
-        "description": "Secondary.red 600"
-      },
-      "700": {
-        "value": "{core.white.a0}",
-        "type": "color",
-        "description": "Secondary.red 500"
-      },
-      "800": {
-        "value": "{core.white.a0}",
-        "type": "color",
-        "description": "Secondary.red 500"
-      },
-      "900": {
         "value": "{core.white.a0}",
         "type": "color",
         "description": "Secondary.red 500"
@@ -8135,7 +8064,7 @@
             "fontFamily": "{main}",
             "fontWeight": "{text.stronger}",
             "fontSize": "12px",
-            "lineHeight": "{line-height.main.lg}",
+            "lineHeight": "{line-height.main.sm}",
             "textCase": "{text-case.none}"
           },
           "type": "typography"
@@ -8157,7 +8086,7 @@
         "fontFamily": "{main}",
         "fontWeight": "{text.normal}",
         "fontSize": "24px",
-        "lineHeight": "{line-height.main.sm}"
+        "lineHeight": "{line-height.main.lg}"
       },
       "type": "typography",
       "description": "Story"
@@ -8227,8 +8156,7 @@
         "fontWeight": "{Medium}",
         "fontSize": "9px",
         "lineHeight": "100%",
-        "textCase": "{text-case.uppercase}",
-        "letterSpacing": "0.6px"
+        "letterSpacing": "3%"
       },
       "type": "typography"
     }
@@ -8239,9 +8167,9 @@
         "md": {
           "value": {
             "fontFamily": "{main}",
-            "fontWeight": "{text.strong}",
-            "fontSize": "{font-size.main.sm}",
-            "lineHeight": "{line-height.main.sm}",
+            "fontWeight": "{text.normal}",
+            "fontSize": "{font-size.main.md}",
+            "lineHeight": "{line-height.main.lg}",
             "textDecoration": "{text-decoration.line-through}"
           },
           "type": "typography"
@@ -8267,7 +8195,7 @@
             "fontFamily": "{main}",
             "fontWeight": "{Regular}",
             "fontSize": "14px",
-            "lineHeight": "{line-height.main.lg}"
+            "lineHeight": "{line-height.main.sm}"
           },
           "type": "typography"
         }
@@ -8359,7 +8287,7 @@
           "fontFamily": "{main}",
           "fontWeight": "{text.stronger}",
           "fontSize": "12px",
-          "lineHeight": "12px",
+          "lineHeight": "100%",
           "letterSpacing": "0%"
         },
         "type": "typography"
@@ -8369,7 +8297,7 @@
           "fontFamily": "{main}",
           "fontWeight": "{text.strong}",
           "fontSize": "14px",
-          "lineHeight": "14px",
+          "lineHeight": "100%",
           "letterSpacing": "0%"
         },
         "type": "typography"
@@ -8379,7 +8307,7 @@
           "fontFamily": "{main}",
           "fontWeight": "{text.strong}",
           "fontSize": "16px",
-          "lineHeight": "16px",
+          "lineHeight": "100%",
           "letterSpacing": "0%"
         },
         "type": "typography"
@@ -8389,7 +8317,7 @@
           "fontFamily": "{main}",
           "fontWeight": "{text.stronger}",
           "fontSize": "18px",
-          "lineHeight": "25px",
+          "lineHeight": "{line-height.main.sm}",
           "letterSpacing": "0%"
         },
         "type": "typography"

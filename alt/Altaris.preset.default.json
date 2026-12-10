@@ -77,65 +77,6 @@
     "stronger": {
       "value": "{Bold}",
       "type": "fontWeights"
-    },
-    "lg": {
-      "value": {
-        "fontFamily": "{main}",
-        "fontWeight": "{text.normal}",
-        "fontSize": "{font-size.main.ml}",
-        "lineHeight": "{line-height.main.lg}"
-      },
-      "type": "typography"
-    },
-    "lg-strong": {
-      "value": {
-        "fontFamily": "{main}",
-        "fontWeight": "{text.strong}",
-        "fontSize": "{font-size.main.ml}",
-        "lineHeight": "{line-height.main.lg}"
-      },
-      "type": "typography"
-    },
-    "lg-stronger": {
-      "value": {
-        "fontFamily": "{main}",
-        "fontWeight": "{text.stronger}",
-        "fontSize": "{font-size.main.ml}",
-        "lineHeight": "{line-height.main.lg}"
-      },
-      "type": "typography"
-    }
-  },
-  "popup": {
-    "registration": {
-      "banner": {
-        "title": {
-          "desk": {
-            "value": {
-              "fontFamily": "{accent}",
-              "fontWeight": "{Bold}",
-              "textCase": "{text-case.uppercase}",
-              "letterSpacing": "-2%",
-              "lineHeight": "{line-height.accent.lg}",
-              "fontSize": "36px"
-            },
-            "type": "typography"
-          }
-        }
-      }
-    }
-  },
-  "banner": {
-    "top-up-account": {
-      "value": {
-        "fontFamily": "{main}",
-        "fontWeight": "{text.stronger}",
-        "fontSize": "16px",
-        "lineHeight": "{line-height.main.sm}",
-        "textCase": "{text-case.uppercase}",
-        "letterSpacing": "3%"
-      },
-      "type": "typography"
     }
   },
   "core": {
@@ -430,19 +371,6 @@
       },
       "a10": {
         "value": "{core.grey.900}",
-        "type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "alpha",
-              "value": "0.10",
-              "space": "lch"
-            }
-          }
-        }
-      },
-      "100a10": {
-        "value": "{core.grey.100}",
         "type": "color",
         "$extensions": {
           "studio.tokens": {
@@ -817,19 +745,6 @@
           }
         }
       },
-      "500a12": {
-        "value": "{core.brand-60.500}",
-        "type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "alpha",
-              "value": "0.12",
-              "space": "lch"
-            }
-          }
-        }
-      },
       "a15": {
         "value": "{core.brand-60.300}",
         "type": "color",
@@ -990,84 +905,6 @@
           }
         }
       },
-      "100a50": {
-        "value": "{core.brand-60.100}",
-        "type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "alpha",
-              "value": "0.5",
-              "space": "lch"
-            }
-          }
-        }
-      },
-      "700a50": {
-        "value": "{core.brand-60.700}",
-        "type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "alpha",
-              "value": "0.5",
-              "space": "lch"
-            }
-          }
-        }
-      },
-      "300a60": {
-        "value": "{core.brand-60.300}",
-        "type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "alpha",
-              "value": "0.6",
-              "space": "lch"
-            }
-          }
-        }
-      },
-      "a60": {
-        "value": "{core.brand-60.800}",
-        "type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "alpha",
-              "value": "0.6",
-              "space": "lch"
-            }
-          }
-        }
-      },
-      "700a60": {
-        "value": "{core.brand-60.700}",
-        "type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "alpha",
-              "value": "0.6",
-              "space": "lch"
-            }
-          }
-        }
-      },
-      "700a0": {
-        "value": "{core.brand-60.700}",
-        "type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "alpha",
-              "value": "0",
-              "space": "lch"
-            }
-          }
-        }
-      },
       "a70": {
         "value": "{core.brand-60.300}",
         "type": "color",
@@ -1076,32 +913,6 @@
             "modify": {
               "type": "alpha",
               "value": "0.7",
-              "space": "lch"
-            }
-          }
-        }
-      },
-      "800a80": {
-        "value": "{core.brand-60.800}",
-        "type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "alpha",
-              "value": "0.8",
-              "space": "lch"
-            }
-          }
-        }
-      },
-      "800a90": {
-        "value": "{core.brand-60.800}",
-        "type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "alpha",
-              "value": "0.9",
               "space": "lch"
             }
           }
@@ -1160,19 +971,6 @@
             "modify": {
               "type": "lighten",
               "value": "0.3",
-              "space": "lch"
-            }
-          }
-        }
-      },
-      "400": {
-        "value": "{core.brand-preset.secondary}",
-        "type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "lighten",
-              "value": "0.15",
               "space": "lch"
             }
           }
@@ -1300,19 +1098,6 @@
           }
         }
       },
-      "a80": {
-        "value": "{core.brand-30.200}",
-        "type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "alpha",
-              "value": "0.8",
-              "space": "lch"
-            }
-          }
-        }
-      },
       "a60": {
         "value": "{core.brand-30.200}",
         "type": "color",
@@ -1360,19 +1145,6 @@
             "modify": {
               "type": "alpha",
               "value": "0.7",
-              "space": "lch"
-            }
-          }
-        }
-      },
-      "800a0": {
-        "value": "{core.brand-30.800}",
-        "type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "alpha",
-              "value": "0",
               "space": "lch"
             }
           }
@@ -1459,31 +1231,6 @@
     },
     "validation": {
       "danger": {
-        "50": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.red 500"
-        },
-        "100": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.red 500"
-        },
-        "200": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.red 500"
-        },
-        "300": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.red 500"
-        },
-        "400": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.red 500"
-        },
         "500": {
           "value": "{core.brand-preset.validation.danger}",
           "type": "color",
@@ -1502,21 +1249,6 @@
               }
             }
           }
-        },
-        "700": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.red 500"
-        },
-        "800": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.red 500"
-        },
-        "900": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.red 500"
         },
         "a20": {
           "value": "{core.brand-preset.validation.danger}",
@@ -1576,31 +1308,6 @@
         }
       },
       "success": {
-        "50": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Primary.emerald 500"
-        },
-        "100": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Primary.emerald 500"
-        },
-        "200": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Primary.emerald 500"
-        },
-        "300": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Primary.emerald 500"
-        },
-        "400": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Primary.emerald 500"
-        },
         "500": {
           "value": "{core.brand-preset.validation.success}",
           "type": "color",
@@ -1619,21 +1326,6 @@
               }
             }
           }
-        },
-        "700": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Primary.emerald 500"
-        },
-        "800": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Primary.emerald 500"
-        },
-        "900": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Primary.emerald 500"
         },
         "a20": {
           "value": "{core.brand-preset.validation.success}",
@@ -1693,31 +1385,6 @@
         }
       },
       "warning": {
-        "50": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.yellow 300"
-        },
-        "100": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.yellow 300"
-        },
-        "200": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.yellow 300"
-        },
-        "300": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.yellow 300"
-        },
-        "400": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.yellow 300"
-        },
         "500": {
           "value": "{core.brand-preset.validation.warning}",
           "type": "color",
@@ -1736,21 +1403,6 @@
               }
             }
           }
-        },
-        "700": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.yellow 300"
-        },
-        "800": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.yellow 300"
-        },
-        "900": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.yellow 300"
         },
         "a30": {
           "value": "{core.brand-preset.validation.warning}",
@@ -1810,31 +1462,6 @@
         }
       },
       "info": {
-        "50": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.yellow 300"
-        },
-        "100": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.yellow 300"
-        },
-        "200": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.yellow 300"
-        },
-        "300": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.yellow 300"
-        },
-        "400": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.yellow 300"
-        },
         "500": {
           "value": "{core.brand-preset.validation.info}",
           "type": "color",
@@ -1854,35 +1481,6 @@
           },
           "description": "Secondary.yellow 300"
         },
-        "700": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.yellow 300"
-        },
-        "800": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.yellow 300"
-        },
-        "900": {
-          "value": "{core.white.a0}",
-          "type": "color",
-          "description": "Secondary.yellow 300"
-        },
-        "a30": {
-          "value": "{core.brand-preset.validation.info}",
-          "type": "color",
-          "$extensions": {
-            "studio.tokens": {
-              "modify": {
-                "type": "alpha",
-                "value": "0.3",
-                "space": "lch"
-              }
-            }
-          },
-          "description": "Secondary.yellow 300"
-        },
         "a10": {
           "value": "{core.brand-preset.validation.info}",
           "type": "color",
@@ -1891,34 +1489,6 @@
               "modify": {
                 "type": "alpha",
                 "value": "0.1",
-                "space": "lch"
-              }
-            }
-          },
-          "description": "Secondary.yellow 300"
-        },
-        "a0": {
-          "value": "{core.brand-preset.validation.warning}",
-          "type": "color",
-          "description": "Secondary.yellow 300",
-          "$extensions": {
-            "studio.tokens": {
-              "modify": {
-                "type": "alpha",
-                "value": "0",
-                "space": "lch"
-              }
-            }
-          }
-        },
-        "600a30": {
-          "value": "{core.brand-preset.validation.info}",
-          "type": "color",
-          "$extensions": {
-            "studio.tokens": {
-              "modify": {
-                "type": "alpha",
-                "value": "0.3",
                 "space": "lch"
               }
             }
@@ -2060,19 +1630,6 @@
           }
         }
       },
-      "a5": {
-        "value": "{core.brand-preset.primary}",
-        "type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "alpha",
-              "value": "0.05",
-              "space": "lch"
-            }
-          }
-        }
-      },
       "300a0": {
         "value": "{core.brand-10.300}",
         "type": "color",
@@ -2112,32 +1669,6 @@
           }
         }
       },
-      "a45": {
-        "value": "{core.brand-preset.primary}",
-        "type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "alpha",
-              "value": "0.45",
-              "space": "lch"
-            }
-          }
-        }
-      },
-      "a10": {
-        "value": "{core.brand-preset.primary}",
-        "type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "alpha",
-              "value": "0.1",
-              "space": "lch"
-            }
-          }
-        }
-      },
       "a40": {
         "value": "{core.brand-preset.primary}",
         "type": "color",
@@ -2159,19 +1690,6 @@
             "modify": {
               "type": "alpha",
               "value": "0.5",
-              "space": "lch"
-            }
-          }
-        }
-      },
-      "a60": {
-        "value": "{core.brand-preset.primary}",
-        "type": "color",
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "alpha",
-              "value": "0.6",
               "space": "lch"
             }
           }
@@ -2276,146 +1794,11 @@
     "800": {
       "value": "32px",
       "type": "dimension"
-    },
-    "overlay": {
-      "value": "{blur.100}",
-      "type": "dimension"
-    },
-    "homepage": {
-      "nav-menu": {
-        "value": "{blur.400}",
-        "type": "dimension"
-      }
     }
   },
   "Expanded": {
     "value": "400",
     "type": "fontWeights"
-  },
-  "homepage": {
-    "payment-block": {
-      "mob": {
-        "title2": {
-          "value": {
-            "fontFamily": "{main}",
-            "fontWeight": "{text.stronger}",
-            "fontSize": "12px",
-            "lineHeight": "{line-height.main.sm}",
-            "textCase": "{text-case.none}"
-          },
-          "type": "typography"
-        }
-      }
-    }
-  },
-  "story": {
-    "title": {
-      "value": {
-        "fontFamily": "{main}",
-        "fontWeight": "{text.normal}",
-        "fontSize": "24px",
-        "lineHeight": "{line-height.main.lg}"
-      },
-      "type": "typography",
-      "description": "Story"
-    }
-  },
-  "games": {
-    "labels": {
-      "value": {
-        "fontFamily": "{main}",
-        "fontWeight": "{Medium}",
-        "fontSize": "9px",
-        "lineHeight": "100%",
-        "letterSpacing": "3%"
-      },
-      "type": "typography"
-    }
-  },
-  "lottery-tournament": {
-    "tiket": {
-      "old-price": {
-        "md": {
-          "value": {
-            "fontFamily": "{main}",
-            "fontWeight": "{text.normal}",
-            "fontSize": "{font-size.main.md}",
-            "lineHeight": "{line-height.main.lg}",
-            "textDecoration": "{text-decoration.line-through}"
-          },
-          "type": "typography"
-        }
-      }
-    }
-  },
-  "tabs": {
-    "pop-up": {
-      "item": {
-        "text": {
-          "value": {
-            "fontFamily": "{main}",
-            "fontWeight": "{Regular}",
-            "fontSize": "14px",
-            "lineHeight": "{line-height.main.sm}"
-          },
-          "type": "typography"
-        }
-      }
-    }
-  },
-  "complete-registration-btn": {
-    "value": {
-      "fontFamily": "{main}",
-      "fontWeight": "{text.normal}",
-      "fontSize": "{font-size.main.md}",
-      "lineHeight": "{line-height.main.sm}"
-    },
-    "type": "typography",
-    "description": "Complete \nregistration"
-  },
-  "wheel": {
-    "sector": {
-      "xs": {
-        "value": {
-          "fontFamily": "{main}",
-          "fontWeight": "{text.stronger}",
-          "fontSize": "12px",
-          "lineHeight": "100%",
-          "letterSpacing": "0%"
-        },
-        "type": "typography"
-      },
-      "sm": {
-        "value": {
-          "fontFamily": "{main}",
-          "fontWeight": "{text.strong}",
-          "fontSize": "14px",
-          "lineHeight": "100%",
-          "letterSpacing": "0%"
-        },
-        "type": "typography"
-      },
-      "md": {
-        "value": {
-          "fontFamily": "{main}",
-          "fontWeight": "{text.strong}",
-          "fontSize": "16px",
-          "lineHeight": "100%",
-          "letterSpacing": "0%"
-        },
-        "type": "typography"
-      },
-      "lg": {
-        "value": {
-          "fontFamily": "{main}",
-          "fontWeight": "{text.stronger}",
-          "fontSize": "18px",
-          "lineHeight": "{line-height.main.sm}",
-          "letterSpacing": "0%"
-        },
-        "type": "typography"
-      }
-    }
   },
   "base": {
     "main": {
@@ -2428,12 +1811,6 @@
     }
   },
   "line-height": {
-    "main": {
-      "sm": {
-        "value": "131%",
-        "type": "lineHeights"
-      }
-    },
     "accent": {
       "lg": {
         "value": "120%",
@@ -2443,41 +1820,6 @@
         "value": "110%",
         "type": "lineHeights"
       }
-    }
-  },
-  "heading": {
-    "sm": {
-      "value": {
-        "fontFamily": "{accent}",
-        "fontWeight": "{Bold}",
-        "fontSize": "{font-size.main.lg}",
-        "lineHeight": "{line-height.accent.sm}",
-        "textCase": "{text-case.none}",
-        "letterSpacing": "0%"
-      },
-      "type": "typography"
-    },
-    "md": {
-      "value": {
-        "fontFamily": "{accent}",
-        "fontWeight": "{Bold}",
-        "fontSize": "{font-size.accent.sm}",
-        "lineHeight": "{line-height.accent.lg}",
-        "letterSpacing": "0%",
-        "textCase": "{text-case.none}"
-      },
-      "type": "typography"
-    },
-    "xl": {
-      "value": {
-        "fontFamily": "{accent}",
-        "fontWeight": "{Bold}",
-        "fontSize": "{font-size.accent.lg}",
-        "lineHeight": "{line-height.accent.sm}",
-        "textCase": "{text-case.none}",
-        "letterSpacing": "-0.56px"
-      },
-      "type": "typography"
     }
   },
   "contextual": {

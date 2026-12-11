@@ -238,6 +238,16 @@
     }
   },
   "button": {
+    "height": {
+      "md": {
+        "value": "{size.500}",
+        "type": "sizing"
+      },
+      "lg": {
+        "value": "{size.600}",
+        "type": "sizing"
+      }
+    },
     "padding-horizontal": {
       "sm": {
         "value": "{spacing.200}",

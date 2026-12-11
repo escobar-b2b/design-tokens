@@ -7482,34 +7482,6 @@
     }
   },
   "blur": {
-    "0": {
-      "value": "0px",
-      "type": "dimension"
-    },
-    "50": {
-      "value": "2px",
-      "type": "dimension"
-    },
-    "100": {
-      "value": "4px",
-      "type": "dimension"
-    },
-    "150": {
-      "value": "6px",
-      "type": "dimension"
-    },
-    "200": {
-      "value": "8px",
-      "type": "dimension"
-    },
-    "400": {
-      "value": "16px",
-      "type": "dimension"
-    },
-    "800": {
-      "value": "32px",
-      "type": "dimension"
-    },
     "overlay": {
       "value": "{blur.100}",
       "type": "dimension"

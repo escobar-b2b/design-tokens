@@ -178,32 +178,6 @@
     }
   },
   "border-radius": {
-    "core": {
-      "0": {
-        "value": "0",
-        "type": "borderRadius"
-      },
-      "100": {
-        "value": "4",
-        "type": "borderRadius"
-      },
-      "200": {
-        "value": "8",
-        "type": "borderRadius"
-      },
-      "300": {
-        "value": "12",
-        "type": "borderRadius"
-      },
-      "400": {
-        "value": "16",
-        "type": "borderRadius"
-      },
-      "full": {
-        "value": "9999",
-        "type": "borderRadius"
-      }
-    },
     "button": {
       "sm": {
         "value": "{border-radius.core.full}",
@@ -7538,34 +7512,6 @@
     }
   },
   "blur": {
-    "0": {
-      "value": "0px",
-      "type": "dimension"
-    },
-    "50": {
-      "value": "2px",
-      "type": "dimension"
-    },
-    "100": {
-      "value": "4px",
-      "type": "dimension"
-    },
-    "150": {
-      "value": "6px",
-      "type": "dimension"
-    },
-    "200": {
-      "value": "8px",
-      "type": "dimension"
-    },
-    "400": {
-      "value": "16px",
-      "type": "dimension"
-    },
-    "800": {
-      "value": "32px",
-      "type": "dimension"
-    },
     "overlay": {
       "value": "{blur.100}",
       "type": "dimension"

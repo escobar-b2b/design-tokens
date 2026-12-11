@@ -606,6 +606,11 @@
             }
           }
         }
+      },
+      "a10": {
+        "value": "rgba(255, 255, 255, 0.1)",
+        "type": "color",
+        "description": "replaceble.white 8%\n"
       }
     },
     "brand-60": {
@@ -1227,6 +1232,10 @@
             }
           }
         }
+      },
+      "a50": {
+        "value": "rgba(255, 234, 127, 0.5)",
+        "type": "color"
       }
     },
     "validation": {
@@ -1764,6 +1773,13 @@
           "type": "color"
         }
       }
+    },
+    "red": {
+      "500": {
+        "value": "{core.white.a0}",
+        "type": "color",
+        "description": "Secondary.red 500"
+      }
     }
   },
   "blur": {
@@ -1808,30 +1824,6 @@
     "accent": {
       "value": "16px",
       "type": "fontSizes"
-    }
-  },
-  "line-height": {
-    "accent": {
-      "lg": {
-        "value": "120%",
-        "type": "lineHeights"
-      },
-      "md": {
-        "value": "110%",
-        "type": "lineHeights"
-      }
-    }
-  },
-  "contextual": {
-    "menu": {
-      "item": {
-        "fill": {
-          "default-v2": {
-            "value": "{core.white.a0}",
-            "type": "color"
-          }
-        }
-      }
     }
   }
 }

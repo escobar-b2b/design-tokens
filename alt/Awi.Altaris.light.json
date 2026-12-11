@@ -6328,55 +6328,6 @@
       "description": "Error payments"
     }
   },
-  "core": {
-    "grey": {
-      "25": {
-        "value": "#F2F0F6",
-        "type": "color",
-        "description": "basic.sand 1100"
-      }
-    },
-    "white": {
-      "a10": {
-        "value": "rgba(255, 255, 255, 0.1)",
-        "type": "color",
-        "description": "replaceble.white 8%\n"
-      }
-    },
-    "brand-60": {
-      "300a8": {
-        "$extensions": {
-          "studio.tokens": {
-            "modify": {
-              "type": "alpha",
-              "value": "0.08",
-              "space": "lch"
-            }
-          }
-        },
-        "value": "{core.brand-60.300}",
-        "type": "color",
-        "description": "replacement.sand 300 (15%)\n"
-      }
-    },
-    "brand-30": {
-      "a25": {
-        "value": "rgba(255, 234, 127, 0.25)",
-        "type": "color"
-      },
-      "a50": {
-        "value": "rgba(255, 234, 127, 0.5)",
-        "type": "color"
-      }
-    },
-    "red": {
-      "500": {
-        "value": "{core.white.a0}",
-        "type": "color",
-        "description": "Secondary.red 500"
-      }
-    }
-  },
   "semantic": {
     "gradients": {
       "1": {

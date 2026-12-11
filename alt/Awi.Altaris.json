@@ -72,6 +72,34 @@
     }
   },
   "button": {
+    "height": {
+      "sm": {
+        "value": "{size.400}",
+        "type": "sizing"
+      },
+      "md": {
+        "value": "{size.500}",
+        "type": "sizing"
+      },
+      "lg": {
+        "value": "{size.600}",
+        "type": "sizing"
+      }
+    },
+    "gap": {
+      "sm": {
+        "value": "{spacing.0}",
+        "type": "spacing"
+      },
+      "md": {
+        "value": "{spacing.0}",
+        "type": "spacing"
+      },
+      "lg": {
+        "value": "{spacing.0}",
+        "type": "spacing"
+      }
+    },
     "padding-horizontal": {
       "sm": {
         "value": "{spacing.300}",
@@ -90,6 +118,46 @@
       "sm": {
         "value": "{spacing.200}",
         "type": "spacing"
+      },
+      "md": {
+        "value": "{spacing.200}",
+        "type": "spacing"
+      },
+      "lg": {
+        "value": "{spacing.200}",
+        "type": "spacing"
+      }
+    },
+    "icon": {
+      "size": {
+        "sm": {
+          "value": "{size.400}",
+          "type": "sizing"
+        },
+        "md": {
+          "value": "{size.600}",
+          "type": "sizing"
+        },
+        "lg": {
+          "value": "{size.800}",
+          "type": "sizing"
+        }
+      }
+    },
+    "icon-only-type": {
+      "size": {
+        "sm": {
+          "value": "{size.400}",
+          "type": "sizing"
+        },
+        "md": {
+          "value": "{size.600}",
+          "type": "sizing"
+        },
+        "lg": {
+          "value": "{size.800}",
+          "type": "sizing"
+        }
       }
     }
   },
@@ -100,6 +168,20 @@
     }
   },
   "border-radius": {
+    "button": {
+      "sm": {
+        "value": "{border-radius.core.full}",
+        "type": "borderRadius"
+      },
+      "md": {
+        "value": "{border-radius.core.full}",
+        "type": "borderRadius"
+      },
+      "lg": {
+        "value": "{border-radius.core.full}",
+        "type": "borderRadius"
+      }
+    },
     "card": {
       "general": {
         "value": "{border-radius.core.300}",

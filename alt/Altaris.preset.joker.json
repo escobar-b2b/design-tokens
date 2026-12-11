@@ -1,4 +1,126 @@
 {
+  "dimension": {
+    "0": {
+      "value": "0px",
+      "type": "dimension"
+    },
+    "1": {
+      "value": "4px",
+      "type": "dimension"
+    },
+    "2": {
+      "value": "8px",
+      "type": "dimension"
+    },
+    "3": {
+      "value": "12px",
+      "type": "dimension"
+    },
+    "4": {
+      "value": "16px",
+      "type": "dimension"
+    },
+    "5": {
+      "value": "20px",
+      "type": "dimension"
+    },
+    "6": {
+      "value": "24px",
+      "type": "dimension"
+    },
+    "8": {
+      "value": "32px",
+      "type": "dimension"
+    },
+    "9": {
+      "value": "36px",
+      "type": "dimension"
+    },
+    "10": {
+      "value": "40px",
+      "type": "dimension"
+    },
+    "11": {
+      "value": "44px",
+      "type": "dimension"
+    },
+    "12": {
+      "value": "48px",
+      "type": "dimension"
+    },
+    "16": {
+      "value": "64px",
+      "type": "dimension"
+    },
+    "24": {
+      "value": "96px",
+      "type": "dimension"
+    },
+    "40": {
+      "value": "160px",
+      "type": "dimension"
+    },
+    "390": {
+      "value": "1560px",
+      "type": "dimension"
+    },
+    "454": {
+      "value": "1816px",
+      "type": "dimension"
+    },
+    "m12": {
+      "value": "-48px",
+      "type": "dimension"
+    },
+    "m8": {
+      "value": "-32px",
+      "type": "dimension"
+    },
+    "m6": {
+      "value": "-24px",
+      "type": "dimension"
+    },
+    "m4": {
+      "value": "-16px",
+      "type": "dimension"
+    },
+    "m3": {
+      "value": "-12px",
+      "type": "dimension"
+    },
+    "m2": {
+      "value": "-8px",
+      "type": "dimension"
+    },
+    "m1": {
+      "value": "-4px",
+      "type": "dimension"
+    },
+    "m0-5": {
+      "value": "-2px",
+      "type": "dimension"
+    },
+    "m0-25": {
+      "value": "-1px",
+      "type": "dimension"
+    },
+    "0-25": {
+      "value": "1px",
+      "type": "dimension"
+    },
+    "0-5": {
+      "value": "2px",
+      "type": "dimension"
+    },
+    "1-5": {
+      "value": "6px",
+      "type": "dimension"
+    },
+    "full": {
+      "value": "9999px",
+      "type": "dimension"
+    }
+  },
   "main": {
     "value": "Futura PT",
     "type": "fontFamilies",
@@ -118,17 +240,17 @@
   "button": {
     "height": {
       "md": {
-        "value": "40px",
+        "value": "{size.500}",
         "type": "sizing"
       },
       "lg": {
-        "value": "48px",
+        "value": "{size.600}",
         "type": "sizing"
       }
     },
     "padding-horizontal": {
       "sm": {
-        "value": "{blur.200}",
+        "value": "{spacing.200}",
         "type": "spacing"
       },
       "md": {
@@ -136,13 +258,13 @@
         "type": "spacing"
       },
       "lg": {
-        "value": "{blur.400}",
+        "value": "{spacing.400}",
         "type": "spacing"
       }
     },
     "text-padding-horizontal": {
       "sm": {
-        "value": "{blur.150}",
+        "value": "{spacing.150}",
         "type": "spacing"
       }
     }
@@ -150,33 +272,41 @@
   "border-radius": {
     "core": {
       "0": {
-        "value": "0",
+        "value": "{dimension.0}",
         "type": "borderRadius"
       },
       "100": {
-        "value": "4",
+        "value": "{dimension.1}",
         "type": "borderRadius"
       },
       "200": {
-        "value": "8",
+        "value": "{dimension.2}",
         "type": "borderRadius"
       },
       "300": {
-        "value": "12",
+        "value": "{dimension.3}",
         "type": "borderRadius"
       },
       "400": {
-        "value": "16",
+        "value": "{dimension.4}",
+        "type": "borderRadius"
+      },
+      "500": {
+        "value": "{dimension.5}",
+        "type": "borderRadius"
+      },
+      "600": {
+        "value": "{dimension.6}",
         "type": "borderRadius"
       },
       "full": {
-        "value": "9999",
+        "value": "{dimension.full}",
         "type": "borderRadius"
       }
     },
     "card": {
       "general": {
-        "value": "{blur.200}",
+        "value": "{border-radius.core.200}",
         "type": "borderRadius"
       }
     },
@@ -191,7 +321,7 @@
       }
     },
     "popover": {
-      "value": "{blur.200}",
+      "value": "{border-radius.core.200}",
       "type": "borderRadius",
       "description": "\n\n\n"
     },
@@ -229,7 +359,7 @@
       "desktop": {
         "special-menu-item": {
           "opened": {
-            "value": "12px",
+            "value": "{border-radius.core.300}",
             "type": "borderRadius"
           }
         }
@@ -258,7 +388,7 @@
         "hover": {
           "value": {
             "color": "{semantic.border.brand.primary.hover}",
-            "width": "{depth.025}",
+            "width": "{border-width.025}",
             "style": "solid"
           },
           "type": "border"
@@ -268,7 +398,7 @@
         "default": {
           "value": {
             "color": "{core.white.a0}",
-            "width": "{blur.0}",
+            "width": "{border-width.0}",
             "style": "solid"
           },
           "type": "border"
@@ -337,7 +467,7 @@
       "active": {
         "value": {
           "color": "{contextual.input.border-color.active}",
-          "width": "{depth.025}",
+          "width": "{border-width.025}",
           "style": "solid"
         },
         "type": "border"
@@ -355,7 +485,7 @@
       "general": {
         "value": {
           "color": "{core.white.a0}",
-          "width": "{depth.025}",
+          "width": "{border-width.025}",
           "style": "solid"
         },
         "type": "border"
@@ -364,7 +494,7 @@
     "devider2": {
       "value": {
         "color": "{core.white.a10}",
-        "width": "{depth.025}",
+        "width": "{border-width.025}",
         "style": "solid"
       },
       "type": "border"
@@ -375,7 +505,7 @@
       "mobile": {
         "value": {
           "x": "{depth.0}",
-          "y": "-1px",
+          "y": "{depth.m025}",
           "blur": "{blur.0}",
           "spread": "{depth.0}",
           "color": "rgba(0,0,0,0)",
@@ -425,8 +555,8 @@
       "filled": {
         "value": {
           "x": "0px",
-          "y": "2px",
-          "blur": "6px",
+          "y": "{depth.50}",
+          "blur": "{blur.150}",
           "spread": "0px",
           "color": "{core.white.a0}",
           "type": "dropShadow"
@@ -436,8 +566,8 @@
       "hover": {
         "value": {
           "x": "0px",
-          "y": "2px",
-          "blur": "6px",
+          "y": "{depth.50}",
+          "blur": "{blur.150}",
           "spread": "0px",
           "color": "{core.white.a0}",
           "type": "dropShadow"
@@ -449,7 +579,7 @@
           "x": "0px",
           "y": "0px",
           "blur": "0px",
-          "spread": "3px",
+          "spread": "{depth.50}",
           "color": "rgba(6,191,163,0.2)",
           "type": "dropShadow"
         },
@@ -458,8 +588,8 @@
       "validation": {
         "value": {
           "x": "0px",
-          "y": "2px",
-          "blur": "6px",
+          "y": "{depth.50}",
+          "blur": "{blur.150}",
           "spread": "0px",
           "color": "{core.white.a0}",
           "type": "dropShadow"
@@ -473,7 +603,7 @@
           {
             "x": "{depth.0}",
             "y": "{depth.100}",
-            "blur": "{depth.200}",
+            "blur": "{blur.200}",
             "spread": "{depth.0}",
             "color": "{core.white.a0}",
             "type": "dropShadow"
@@ -481,7 +611,7 @@
           {
             "x": "{depth.0}",
             "y": "{depth.025}",
-            "blur": "{depth.0}",
+            "blur": "{blur.0}",
             "spread": "{depth.0}",
             "color": "{core.white.a0}",
             "type": "innerShadow"
@@ -495,8 +625,8 @@
         "value": [
           {
             "x": "{depth.0}",
-            "y": "-4px",
-            "blur": "24px",
+            "y": "{depth.m100}",
+            "blur": "{blur.600}",
             "spread": "{depth.0}",
             "color": "rgba(0,0,0,0.1)",
             "type": "dropShadow"
@@ -509,7 +639,7 @@
       "value": {
         "x": "0",
         "y": "0px",
-        "blur": "20px",
+        "blur": "{blur.500}",
         "spread": "0",
         "color": "{core.brand-60.900a50}",
         "type": "dropShadow"
@@ -520,7 +650,7 @@
       "value": {
         "x": "0px",
         "y": "9px",
-        "blur": "8px",
+        "blur": "{blur.200}",
         "spread": "0px",
         "color": "{core.grey.a10}",
         "type": "dropShadow"
@@ -553,8 +683,8 @@
     "notification": {
       "value": {
         "x": "0px",
-        "y": "8px",
-        "blur": "8px",
+        "y": "{depth.200}",
+        "blur": "{blur.200}",
         "spread": "0px",
         "color": "{core.grey.a10}",
         "type": "dropShadow"
@@ -618,7 +748,7 @@
           "value": {
             "x": "0px",
             "y": "0px",
-            "blur": "20px",
+            "blur": "{blur.500}",
             "spread": "0px",
             "color": "{core.brand-60.900a50}",
             "type": "dropShadow"
@@ -633,7 +763,7 @@
           {
             "x": "0",
             "y": "0",
-            "blur": "4",
+            "blur": "{blur.100}",
             "spread": "0",
             "color": "{core.white.a25}",
             "type": "dropShadow"
@@ -2358,31 +2488,51 @@
   },
   "blur": {
     "0": {
-      "value": "0px",
+      "value": "{dimension.0}",
+      "type": "dimension"
+    },
+    "25": {
+      "value": "{dimension.0-25}",
       "type": "dimension"
     },
     "50": {
-      "value": "2px",
+      "value": "{dimension.0-5}",
       "type": "dimension"
     },
     "100": {
-      "value": "4px",
+      "value": "{dimension.1}",
       "type": "dimension"
     },
     "150": {
-      "value": "6px",
+      "value": "{dimension.1-5}",
       "type": "dimension"
     },
     "200": {
-      "value": "8px",
+      "value": "{dimension.2}",
+      "type": "dimension"
+    },
+    "300": {
+      "value": "{dimension.3}",
       "type": "dimension"
     },
     "400": {
-      "value": "16px",
+      "value": "{dimension.4}",
+      "type": "dimension"
+    },
+    "500": {
+      "value": "{dimension.5}",
+      "type": "dimension"
+    },
+    "600": {
+      "value": "{dimension.6}",
       "type": "dimension"
     },
     "800": {
-      "value": "32px",
+      "value": "{dimension.8}",
+      "type": "dimension"
+    },
+    "1100": {
+      "value": "{dimension.11}",
       "type": "dimension"
     },
     "overlay": {
@@ -2418,14 +2568,14 @@
         }
       },
       "padding-left": {
-        "value": "{blur.200}",
+        "value": "{spacing.200}",
         "type": "spacing"
       }
     }
   },
   "datepicker": {
     "padding": {
-      "value": "12px",
+      "value": "{spacing.300}",
       "type": "spacing"
     },
     "selects": {

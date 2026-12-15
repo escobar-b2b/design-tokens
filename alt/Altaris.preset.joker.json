@@ -501,19 +501,6 @@
     }
   },
   "shadow": {
-    "header": {
-      "mobile": {
-        "value": {
-          "x": "{depth.0}",
-          "y": "{depth.m025}",
-          "blur": "{blur.0}",
-          "spread": "{depth.0}",
-          "color": "rgba(0,0,0,0)",
-          "type": "dropShadow"
-        },
-        "type": "boxShadow"
-      }
-    },
     "icon-graphic": {
       "slate-1": {
         "default": {
@@ -679,17 +666,6 @@
         ],
         "type": "boxShadow"
       }
-    },
-    "notification": {
-      "value": {
-        "x": "0px",
-        "y": "{depth.200}",
-        "blur": "{blur.200}",
-        "spread": "0px",
-        "color": "{core.grey.a10}",
-        "type": "dropShadow"
-      },
-      "type": "boxShadow"
     },
     "lottery-tournament": {
       "players-prizes": {

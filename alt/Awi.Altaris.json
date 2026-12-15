@@ -739,51 +739,6 @@
       }
     },
     "header": {
-      "notification": {
-        "value": {
-          "x": "{depth.0}",
-          "y": "{depth.0}",
-          "blur": "{blur.0}",
-          "spread": "{depth.0}",
-          "color": "{core.white.a0}",
-          "type": "dropShadow"
-        },
-        "type": "boxShadow"
-      },
-      "welcome-bonus": {
-        "timer": {
-          "value": {
-            "x": "{depth.0}",
-            "y": "{depth.025}",
-            "blur": "{blur.0}",
-            "spread": "{depth.0}",
-            "color": "{core.grey.900}",
-            "type": "dropShadow"
-          },
-          "type": "boxShadow"
-        }
-      },
-      "menu-item-desktop-active": {
-        "value": [
-          {
-            "x": "{depth.0}",
-            "y": "{depth.0}",
-            "blur": "{blur.100}",
-            "spread": "{depth.0}",
-            "color": "{core.white.a0}",
-            "type": "dropShadow"
-          },
-          {
-            "x": "{depth.0}",
-            "y": "{depth.0}",
-            "blur": "{blur.200}",
-            "spread": "{depth.0}",
-            "color": "{core.white.a0}",
-            "type": "dropShadow"
-          }
-        ],
-        "type": "boxShadow"
-      },
       "general": {
         "value": {
           "x": "{depth.0}",
@@ -791,17 +746,6 @@
           "blur": "{blur.300}",
           "spread": "{depth.0}",
           "color": "{core.grey.800a40}",
-          "type": "dropShadow"
-        },
-        "type": "boxShadow"
-      },
-      "mobile": {
-        "value": {
-          "x": "{depth.0}",
-          "y": "{depth.0}",
-          "blur": "{blur.0}",
-          "spread": "{depth.0}",
-          "color": "{core.white.a0}",
           "type": "dropShadow"
         },
         "type": "boxShadow"
@@ -889,42 +833,7 @@
               "type": "innerShadow"
             },
             "type": "boxShadow"
-          },
-          "inactive": {
-            "value": {
-              "x": "{depth.0}",
-              "y": "{depth.0}",
-              "blur": "{blur.100}",
-              "spread": "{depth.0}",
-              "color": "{core.grey.100}",
-              "type": "innerShadow"
-            },
-            "type": "boxShadow"
           }
-        }
-      },
-      "slate-2": {
-        "default": {
-          "value": {
-            "x": "{depth.0}",
-            "y": "{depth.0}",
-            "blur": "{blur.100}",
-            "spread": "{depth.0}",
-            "color": "{core.brand-30.50}",
-            "type": "innerShadow"
-          },
-          "type": "boxShadow"
-        },
-        "hover": {
-          "value": {
-            "x": "{depth.0}",
-            "y": "{depth.0}",
-            "blur": "{blur.100}",
-            "spread": "{depth.0}",
-            "color": "{core.brand-30.50}",
-            "type": "innerShadow"
-          },
-          "type": "boxShadow"
         }
       }
     },
@@ -938,24 +847,6 @@
         "type": "innerShadow"
       },
       "type": "boxShadow"
-    },
-    "selection-controls": {
-      "controls": {
-        "fill": {
-          "banner": {
-            "value": {
-              "x": "{depth.0}",
-              "y": "{depth.025}",
-              "blur": "{blur.0}",
-              "spread": "{depth.0}",
-              "color": "{core.brand-60.a20}",
-              "type": "dropShadow"
-            },
-            "type": "boxShadow",
-            "description": "selection-controls.controls.fill.banner."
-          }
-        }
-      }
     },
     "input": {
       "default": {
@@ -992,26 +883,8 @@
       }
     },
     "drop": {
-      "modal": {
-        "value": {
-          "x": "0",
-          "y": "0",
-          "blur": "0",
-          "spread": "0",
-          "color": "{core.white.a0}",
-          "type": "dropShadow"
-        },
-        "type": "boxShadow"
-      },
       "small": {
-        "value": {
-          "x": "{depth.0}",
-          "y": "{depth.50}",
-          "blur": "{blur.150}",
-          "spread": "{depth.0}",
-          "color": "{core.grey.a10}",
-          "type": "dropShadow"
-        },
+        "value": "{shadow.drop.sm}",
         "type": "boxShadow"
       },
       "medium": {
@@ -1019,17 +892,6 @@
           "x": "{depth.0}",
           "y": "{depth.200}",
           "blur": "{blur.200}",
-          "spread": "{depth.0}",
-          "color": "{core.grey.a5}",
-          "type": "dropShadow"
-        },
-        "type": "boxShadow"
-      },
-      "large": {
-        "value": {
-          "x": "{depth.0}",
-          "y": "{depth.800}",
-          "blur": "{blur.800}",
           "spread": "{depth.0}",
           "color": "{core.grey.a5}",
           "type": "dropShadow"
@@ -1055,17 +917,6 @@
             "type": "innerShadow"
           }
         ],
-        "type": "boxShadow"
-      },
-      "up": {
-        "value": {
-          "x": "{depth.0}",
-          "y": "{depth.m200}",
-          "blur": "{blur.400}",
-          "spread": "{depth.0}",
-          "color": "{core.grey.a30}",
-          "type": "dropShadow"
-        },
         "type": "boxShadow"
       },
       "down": {
@@ -1139,6 +990,11 @@
       },
       "type": "boxShadow",
       "description": "Вимкнена тінь: прозора, усі розміри 0"
+    },
+    "surface": {
+      "value": "{shadow.none}",
+      "type": "boxShadow",
+      "description": "Тінь поверхні: у dark і Joker вимкнена, у light — drop.md"
     },
     "up": {
       "sm": {
@@ -1231,17 +1087,6 @@
       }
     },
     "inner": {
-      "small": {
-        "value": {
-          "x": "{depth.0}",
-          "y": "{depth.50}",
-          "blur": "{blur.50}",
-          "spread": "{depth.0}",
-          "color": "{core.brand-60.a10}",
-          "type": "innerShadow"
-        },
-        "type": "boxShadow"
-      },
       "sm": {
         "value": {
           "x": "{depth.0}",
@@ -1317,22 +1162,6 @@
       "type": "boxShadow"
     },
     "tab-bar": {
-      "item": {
-        "active": {
-          "value": [
-            {
-              "x": "{depth.0}",
-              "y": "{depth.0}",
-              "blur": "{blur.0}",
-              "spread": "{depth.0}",
-              "color": "{core.white.a0}",
-              "type": "dropShadow"
-            }
-          ],
-          "type": "boxShadow",
-          "description": "0px 0px 4px 0px #E028FD"
-        }
-      },
       "general": {
         "value": [
           {
@@ -1346,10 +1175,6 @@
         ],
         "type": "boxShadow"
       }
-    },
-    "datepicker": {
-      "value": "{shadow.drop.small}",
-      "type": "boxShadow"
     },
     "tooltip": {
       "value": [
@@ -1365,7 +1190,7 @@
       "type": "boxShadow"
     },
     "popup": {
-      "value": "{shadow.drop.modal}",
+      "value": "{shadow.none}",
       "type": "boxShadow"
     },
     "menu": {
@@ -1414,44 +1239,9 @@
             "type": "boxShadow"
           }
         }
-      },
-      "desktop": {
-        "value": {
-          "x": "{depth.0}",
-          "y": "{depth.100}",
-          "blur": "{blur.100}",
-          "spread": "",
-          "color": "{core.white.a0}",
-          "type": "dropShadow"
-        },
-        "type": "boxShadow"
       }
     },
     "profile": {
-      "header": {
-        "value": [
-          {
-            "x": "{depth.0}",
-            "y": "{depth.025}",
-            "blur": "{blur.0}",
-            "spread": "{depth.0}",
-            "color": "{core.brand-60.a70}",
-            "type": "innerShadow"
-          }
-        ],
-        "type": "boxShadow"
-      },
-      "notification": {
-        "value": {
-          "x": "{depth.0}",
-          "y": "{depth.0}",
-          "blur": "{blur.0}",
-          "spread": "{depth.0}",
-          "color": "{core.white.a0}",
-          "type": "dropShadow"
-        },
-        "type": "boxShadow"
-      },
       "image": {
         "value": [
           {
@@ -1472,33 +1262,9 @@
           }
         ],
         "type": "boxShadow"
-      },
-      "card": {
-        "balance": {
-          "value": [
-            {
-              "x": "0px",
-              "y": "0px",
-              "blur": "0px",
-              "spread": "0px",
-              "color": "{core.white.a0}",
-              "type": "dropShadow"
-            }
-          ],
-          "type": "boxShadow"
-        }
       }
     },
     "segment-control": {
-      "item": {
-        "fill": {
-          "active": {
-            "value": "{shadow.button.secondary.active}",
-            "type": "boxShadow",
-            "description": "contextual.segment-control.item.fill.active"
-          }
-        }
-      },
       "tabs": {
         "item": {
           "active": {
@@ -1531,20 +1297,10 @@
       }
     },
     "popover": {
-      "value": "{shadow.drop.large}",
+      "value": "{shadow.drop.xl}",
       "type": "boxShadow"
     },
     "homepage": {
-      "collections": {
-        "value": "{shadow.drop.small}",
-        "type": "boxShadow"
-      },
-      "slider": {
-        "payment-block": {
-          "value": "{shadow.drop.small}",
-          "type": "boxShadow"
-        }
-      },
       "nav-menu": {
         "value": [
           {
@@ -1585,27 +1341,6 @@
             "type": "innerShadow"
           }
         ],
-        "type": "boxShadow"
-      },
-      "mobile": {
-        "nav-menu-category": {
-          "value": [
-            {
-              "x": "{depth.0}",
-              "y": "{depth.0}",
-              "blur": "{blur.0}",
-              "spread": "{depth.0}",
-              "color": "{core.white.a0}",
-              "type": "dropShadow"
-            }
-          ],
-          "type": "boxShadow"
-        }
-      }
-    },
-    "bonus": {
-      "Slade": {
-        "value": "{shadow.drop.small}",
         "type": "boxShadow"
       }
     },
@@ -1675,10 +1410,6 @@
         }
       }
     },
-    "notification": {
-      "value": "{shadow.drop.medium}",
-      "type": "boxShadow"
-    },
     "lottery-tournament": {
       "tabs": {
         "item": {
@@ -1739,36 +1470,6 @@
           },
           "type": "boxShadow"
         }
-      },
-      "cart": {
-        "value": [
-          {
-            "x": "{depth.0}",
-            "y": "{depth.0}",
-            "blur": "{blur.0}",
-            "spread": "0",
-            "color": "{core.white.a0}",
-            "type": "dropShadow"
-          }
-        ],
-        "type": "boxShadow",
-        "description": "contextual.tabs.lottery-tournament.item"
-      },
-      "desktop": {
-        "block": {
-          "value": [
-            {
-              "x": "{depth.0}",
-              "y": "{depth.0}",
-              "blur": "{blur.0}",
-              "spread": "0",
-              "color": "{core.white.a0}",
-              "type": "dropShadow"
-            }
-          ],
-          "type": "boxShadow",
-          "description": "contextual.tabs.lottery-tournament.item"
-        }
       }
     },
     "filter&sorting": {
@@ -1794,34 +1495,6 @@
     },
     "wheel": {
       "popup": {
-        "multiplier": {
-          "active": {
-            "value": [
-              {
-                "x": "0px",
-                "y": "0px",
-                "blur": "0px",
-                "spread": "0px",
-                "color": "{core.white.a0}",
-                "type": "dropShadow"
-              }
-            ],
-            "type": "boxShadow"
-          },
-          "normal": {
-            "value": [
-              {
-                "x": "0px",
-                "y": "0px",
-                "blur": "0px",
-                "spread": "0px",
-                "color": "{core.white.a0}",
-                "type": "dropShadow"
-              }
-            ],
-            "type": "boxShadow"
-          }
-        },
         "general": {
           "value": {
             "x": "0px",
@@ -1966,19 +1639,6 @@
       }
     },
     "mobile-application": {
-      "banner": {
-        "value": [
-          {
-            "x": "0",
-            "y": "0",
-            "blur": "{blur.100}",
-            "spread": "0",
-            "color": "{core.grey.a30}",
-            "type": "dropShadow"
-          }
-        ],
-        "type": "boxShadow"
-      },
       "card": {
         "value": [
           {
@@ -1994,21 +1654,6 @@
       }
     },
     "deals": {
-      "timer": {
-        "timer-highlight": {
-          "value": [
-            {
-              "x": "0px",
-              "y": "{depth.50}",
-              "blur": "{blur.150}",
-              "spread": "0px",
-              "color": "{core.brand-60.a10}",
-              "type": "dropShadow"
-            }
-          ],
-          "type": "boxShadow"
-        }
-      },
       "promo-code-button": {
         "value": [
           {
@@ -2109,33 +1754,9 @@
           ],
           "type": "boxShadow"
         }
-      },
-      "lower": {
-        "value": [
-          {
-            "x": "0",
-            "y": "{depth.m025}",
-            "blur": "0",
-            "spread": "0",
-            "color": "{core.grey.a8}",
-            "type": "dropShadow"
-          }
-        ],
-        "type": "boxShadow"
       }
     },
     "welcome-bonus": {
-      "progress": {
-        "value": {
-          "x": "{depth.0}",
-          "y": "{depth.0}",
-          "blur": "{blur.0}",
-          "spread": "{depth.0}",
-          "color": "{core.white.a0}",
-          "type": "dropShadow"
-        },
-        "type": "boxShadow"
-      },
       "card": {
         "value": {
           "x": "{depth.0}",
@@ -2147,29 +1768,6 @@
         },
         "type": "boxShadow",
         "description": "selection-controls.controls.fill.banner."
-      }
-    },
-    "tabs": {
-      "popup": {
-        "value": "{shadow.drop.medium}",
-        "type": "boxShadow",
-        "description": "contextual.tabs.lottery-tournament.item"
-      }
-    },
-    "content": {
-      "desktop": {
-        "value": [
-          {
-            "x": "{depth.0}",
-            "y": "{depth.0}",
-            "blur": "{blur.0}",
-            "spread": "0",
-            "color": "{core.white.a0}",
-            "type": "dropShadow"
-          }
-        ],
-        "type": "boxShadow",
-        "description": "contextual.tabs.lottery-tournament.item"
       }
     },
     "referal": {

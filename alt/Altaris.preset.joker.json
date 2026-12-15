@@ -771,6 +771,20 @@
         ],
         "type": "boxShadow"
       }
+    },
+    "glow": {
+      "md": {
+        "value": {
+          "x": "{depth.0}",
+          "y": "{depth.0}",
+          "blur": "{blur.400}",
+          "spread": "{depth.0}",
+          "color": "{core.brand-60.900a50}",
+          "type": "dropShadow"
+        },
+        "type": "boxShadow",
+        "description": "Світіння навколо, середнє (попап)"
+      }
     }
   },
   "contextual": {

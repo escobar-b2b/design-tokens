@@ -1078,6 +1078,156 @@
           "type": "dropShadow"
         },
         "type": "boxShadow"
+      },
+      "sm": {
+        "value": {
+          "x": "{depth.0}",
+          "y": "{depth.50}",
+          "blur": "{blur.150}",
+          "spread": "{depth.0}",
+          "color": "{core.grey.a8}",
+          "type": "dropShadow"
+        },
+        "type": "boxShadow",
+        "description": "Тінь вниз, мала: картки, кнопки, інпути"
+      },
+      "md": {
+        "value": {
+          "x": "{depth.0}",
+          "y": "{depth.100}",
+          "blur": "{blur.200}",
+          "spread": "{depth.0}",
+          "color": "{core.brand-60.800a10}",
+          "type": "dropShadow"
+        },
+        "type": "boxShadow",
+        "description": "Тінь вниз, середня: меню, хедер, блоки"
+      },
+      "lg": {
+        "value": {
+          "x": "{depth.0}",
+          "y": "{depth.200}",
+          "blur": "{blur.400}",
+          "spread": "{depth.0}",
+          "color": "{core.grey.a15}",
+          "type": "dropShadow"
+        },
+        "type": "boxShadow",
+        "description": "Тінь вниз, велика: випадні меню, поповери"
+      },
+      "xl": {
+        "value": {
+          "x": "{depth.0}",
+          "y": "{depth.800}",
+          "blur": "{blur.800}",
+          "spread": "{depth.0}",
+          "color": "{core.grey.a5}",
+          "type": "dropShadow"
+        },
+        "type": "boxShadow",
+        "description": "Тінь вниз, дуже велика: великі поповери"
+      }
+    },
+    "none": {
+      "value": {
+        "x": "{depth.0}",
+        "y": "{depth.0}",
+        "blur": "{blur.0}",
+        "spread": "{depth.0}",
+        "color": "{semantic.background.transparent}",
+        "type": "dropShadow"
+      },
+      "type": "boxShadow",
+      "description": "Вимкнена тінь: прозора, усі розміри 0"
+    },
+    "up": {
+      "sm": {
+        "value": {
+          "x": "{depth.0}",
+          "y": "{depth.m100}",
+          "blur": "{blur.200}",
+          "spread": "{depth.0}",
+          "color": "{core.grey.a10}",
+          "type": "dropShadow"
+        },
+        "type": "boxShadow",
+        "description": "Тінь вгору, мала: таб-бар знизу екрана"
+      },
+      "lg": {
+        "value": {
+          "x": "{depth.0}",
+          "y": "{depth.m200}",
+          "blur": "{blur.400}",
+          "spread": "{depth.0}",
+          "color": "{core.grey.a30}",
+          "type": "dropShadow"
+        },
+        "type": "boxShadow",
+        "description": "Тінь вгору, велика"
+      }
+    },
+    "glow": {
+      "xs": {
+        "value": {
+          "x": "{depth.0}",
+          "y": "{depth.0}",
+          "blur": "{blur.100}",
+          "spread": "{depth.0}",
+          "color": "{core.grey.a10}",
+          "type": "dropShadow"
+        },
+        "type": "boxShadow",
+        "description": "Світіння навколо, дуже мале"
+      },
+      "sm": {
+        "value": {
+          "x": "{depth.0}",
+          "y": "{depth.0}",
+          "blur": "{blur.200}",
+          "spread": "{depth.0}",
+          "color": "{core.brand-60.a20}",
+          "type": "dropShadow"
+        },
+        "type": "boxShadow",
+        "description": "Світіння навколо, мале"
+      },
+      "md": {
+        "value": {
+          "x": "{depth.0}",
+          "y": "{depth.0}",
+          "blur": "{blur.400}",
+          "spread": "{depth.0}",
+          "color": "{core.brand-60.a20}",
+          "type": "dropShadow"
+        },
+        "type": "boxShadow",
+        "description": "Світіння навколо, середнє (попап)"
+      }
+    },
+    "line": {
+      "top": {
+        "value": {
+          "x": "{depth.0}",
+          "y": "{depth.m025}",
+          "blur": "{blur.0}",
+          "spread": "{depth.0}",
+          "color": "{core.grey.a8}",
+          "type": "dropShadow"
+        },
+        "type": "boxShadow",
+        "description": "Лінія 1px над елементом"
+      },
+      "bottom": {
+        "value": {
+          "x": "{depth.0}",
+          "y": "{depth.025}",
+          "blur": "{blur.0}",
+          "spread": "{depth.0}",
+          "color": "{core.grey.a20}",
+          "type": "dropShadow"
+        },
+        "type": "boxShadow",
+        "description": "Лінія 1px під елементом"
       }
     },
     "inner": {
@@ -1091,6 +1241,68 @@
           "type": "innerShadow"
         },
         "type": "boxShadow"
+      },
+      "sm": {
+        "value": {
+          "x": "{depth.0}",
+          "y": "{depth.50}",
+          "blur": "{blur.50}",
+          "spread": "{depth.0}",
+          "color": "{core.brand-60.a10}",
+          "type": "innerShadow"
+        },
+        "type": "boxShadow",
+        "description": "Внутрішня тінь, мала (натиснута кнопка)"
+      },
+      "line": {
+        "value": {
+          "x": "{depth.0}",
+          "y": "{depth.025}",
+          "blur": "{blur.0}",
+          "spread": "{depth.0}",
+          "color": "{core.brand-60.a70}",
+          "type": "innerShadow"
+        },
+        "type": "boxShadow",
+        "description": "Внутрішня лінія 1px зверху"
+      },
+      "glow": {
+        "default": {
+          "value": {
+            "x": "{depth.0}",
+            "y": "{depth.0}",
+            "blur": "{blur.100}",
+            "spread": "{depth.0}",
+            "color": "{core.grey.200}",
+            "type": "innerShadow"
+          },
+          "type": "boxShadow",
+          "description": "Внутрішнє світіння, нейтральне"
+        },
+        "accent": {
+          "value": {
+            "x": "{depth.0}",
+            "y": "{depth.0}",
+            "blur": "{blur.100}",
+            "spread": "{depth.0}",
+            "color": "{core.brand-30.50}",
+            "type": "innerShadow"
+          },
+          "type": "boxShadow",
+          "description": "Внутрішнє світіння, акцентне"
+        },
+        "brand": {
+          "value": {
+            "x": "{depth.0}",
+            "y": "{depth.0}",
+            "blur": "{blur.100}",
+            "spread": "{depth.0}",
+            "color": "{core.brand-10.400}",
+            "type": "innerShadow"
+          },
+          "type": "boxShadow",
+          "description": "Внутрішнє світіння, брендове"
+        }
       }
     },
     "dropdown menu": {
@@ -6420,6 +6632,11 @@
             }
           }
         }
+      },
+      "transparent": {
+        "value": "{core.white.a0}",
+        "type": "color",
+        "description": "Єдиний прозорий колір: вимкнені тіні, обведення, дивайдери"
       }
     },
     "icon": {

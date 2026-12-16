@@ -2221,7 +2221,7 @@
       },
       "badge": {
         "fill": {
-          "value": "{core.white.a100}",
+          "value": "{semantic.background.5}",
           "type": "color"
         },
         "border": {
@@ -2264,7 +2264,7 @@
       "illustration": {
         "background": {
           "fill": {
-            "value": "{core.white.a100}",
+            "value": "{semantic.background.5}",
             "type": "color"
           },
           "fill-2": {
@@ -2850,7 +2850,7 @@
               "description": "Lootboxes"
             },
             "active": {
-              "value": "{core.brand-30.500}",
+              "value": "{semantic.background.brand.secondary.default}",
               "type": "color",
               "description": "Lootboxes"
             }
@@ -3339,7 +3339,7 @@
           },
           "direction": {
             "fill1": {
-              "value": "{core.brand-30.500}",
+              "value": "{semantic.background.brand.secondary.default}",
               "type": "color"
             },
             "fill2": {
@@ -4369,7 +4369,7 @@
       },
       "winning-now": {
         "background": {
-          "value": "{core.brand-60.900}",
+          "value": "{semantic.background.4}",
           "type": "color"
         },
         "card": {
@@ -4442,7 +4442,7 @@
         }
       },
       "fill": {
-        "value": "{core.brand-60.900}",
+        "value": "{semantic.background.4}",
         "type": "color"
       },
       "fill-v2": {
@@ -4502,7 +4502,7 @@
             "type": "color"
           },
           "fill": {
-            "value": "{core.brand-30.500}",
+            "value": "{semantic.background.brand.secondary.default}",
             "type": "color"
           }
         },
@@ -5095,7 +5095,7 @@
               "type": "color"
             },
             "active": {
-              "value": "{core.white.a100}",
+              "value": "{semantic.background.5}",
               "type": "color"
             }
           },
@@ -5405,12 +5405,12 @@
             "type": "color"
           },
           "fill-end": {
-            "value": "{core.brand-30.500}",
+            "value": "{semantic.background.brand.secondary.default}",
             "type": "color"
           }
         },
         "background": {
-          "value": "{core.brand-60.900}",
+          "value": "{semantic.background.4}",
           "type": "color",
           "description": "Lootboxes"
         }

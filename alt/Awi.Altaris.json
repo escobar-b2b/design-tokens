@@ -2164,10 +2164,6 @@
         }
       },
       "badge": {
-        "fill": {
-          "value": "{semantic.background.5}",
-          "type": "color"
-        },
         "glow": {
           "value": "{core.brand-30.100}",
           "type": "color"
@@ -2325,10 +2321,6 @@
       },
       "illustration": {
         "background": {
-          "fill": {
-            "value": "{semantic.background.5}",
-            "type": "color"
-          },
           "fill-2": {
             "value": "{core.brand-60.600}",
             "type": "color"
@@ -2876,11 +2868,6 @@
               "value": "{core.white.a0}",
               "type": "color",
               "description": "Lootboxes"
-            },
-            "active": {
-              "value": "{semantic.background.brand.secondary.default}",
-              "type": "color",
-              "description": "Lootboxes"
             }
           },
           "border": {
@@ -3049,11 +3036,6 @@
             "description": "Lootboxes"
           }
         },
-        "background": {
-          "value": "{semantic.background.4}",
-          "type": "color",
-          "description": "Lootboxes"
-        },
         "selected": {
           "fill": {
             "value": "linear-gradient(167deg, {core.brand-30.50} , {core.brand-30.500} )",
@@ -3061,10 +3043,6 @@
           },
           "fill-start": {
             "value": "{core.brand-30.50}",
-            "type": "color"
-          },
-          "fill-end": {
-            "value": "{semantic.background.brand.secondary.default}",
             "type": "color"
           }
         }
@@ -4503,10 +4481,6 @@
         }
       },
       "winning-now": {
-        "background": {
-          "value": "{semantic.background.4}",
-          "type": "color"
-        },
         "card": {
           "text": {
             "value": "{core.brand-10.50}",
@@ -4575,10 +4549,6 @@
           "value": "{core.brand-10.a25}",
           "type": "color"
         }
-      },
-      "fill": {
-        "value": "{semantic.background.4}",
-        "type": "color"
       },
       "fill-v2": {
         "value": "{semantic.background.5}",
@@ -5144,10 +5114,6 @@
             "default": {
               "value": "{core.brand-60.700}",
               "type": "color"
-            },
-            "active": {
-              "value": "{semantic.background.5}",
-              "type": "color"
             }
           },
           "text": {
@@ -5164,22 +5130,11 @@
               "type": "color"
             }
           }
-        },
-        "fill": {
-          "value": "{contextual.lottery-tournament.tabs.item.fill.active}",
-          "type": "color"
         }
       },
       "prize": {
         "fill": {
           "value": "{core.white.a8}",
-          "type": "color",
-          "description": "status-inactive"
-        }
-      },
-      "inner-page": {
-        "fill": {
-          "value": "{contextual.lottery-tournament.tabs.item.fill.active}",
           "type": "color",
           "description": "status-inactive"
         }
@@ -5199,23 +5154,9 @@
       }
     },
     "news": {
-      "inner-page": {
-        "fill": {
-          "value": "{contextual.lottery-tournament.tabs.item.fill.active}",
-          "type": "color",
-          "description": "status-inactive"
-        }
-      },
       "card": {
         "fill": {
           "value": "{core.brand-60.a20}",
-          "type": "color",
-          "description": "status-inactive"
-        }
-      },
-      "banner": {
-        "fill": {
-          "value": "{contextual.lottery-tournament.tabs.item.fill.active}",
           "type": "color",
           "description": "status-inactive"
         }

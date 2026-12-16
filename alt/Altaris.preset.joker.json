@@ -1737,10 +1737,6 @@
               "type": "color"
             }
           }
-        },
-        "fill": {
-          "value": "{core.brand-60.800}",
-          "type": "color"
         }
       },
       "prize": {

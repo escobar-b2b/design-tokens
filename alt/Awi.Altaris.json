@@ -2175,6 +2175,10 @@
         "border": {
           "value": "{core.brand-30.100}",
           "type": "color"
+        },
+        "fill": {
+          "value": "{semantic.background.5}",
+          "type": "color"
         }
       },
       "popup": {
@@ -2184,10 +2188,6 @@
         },
         "multiplier": {
           "fill": {
-            "normal": {
-              "value": "{core.white.a0}",
-              "type": "color"
-            },
             "active": {
               "value": "{core.white.a100}",
               "type": "color"
@@ -2221,11 +2221,6 @@
           }
         },
         "vip-bet-amount": {
-          "fill": {
-            "value": "{semantic.background.brand.primary.default}",
-            "type": "color",
-            "description": "vip bet amount"
-          },
           "active": {
             "border": {
               "value": "{semantic.border.brand.primary.default}",
@@ -2359,10 +2354,6 @@
           "default": {
             "value": "{core.brand-30.50}",
             "type": "color"
-          },
-          "hover": {
-            "value": "{core.white.a100}",
-            "type": "color"
           }
         },
         "border": {
@@ -2436,7 +2427,7 @@
     "up-button": {
       "fill": {
         "standard": {
-          "value": "{core.grey.900}",
+          "value": "{semantic.background.6}",
           "type": "color"
         },
         "hover": {
@@ -2463,12 +2454,6 @@
           "value": "{core.brand-60.800}",
           "type": "color"
         }
-      }
-    },
-    "top-up": {
-      "banner": {
-        "value": "{semantic.gradients.2}",
-        "type": "color"
       }
     },
     "hall-of-fame": {
@@ -2500,10 +2485,6 @@
     "achivments": {
       "status": {
         "fill": {
-          "progress": {
-            "value": "{core.brand-30.500}",
-            "type": "color"
-          },
           "done": {
             "value": "{core.brand-30.500}",
             "type": "color"
@@ -2581,20 +2562,12 @@
         },
         "nornal": {
           "fiill": {
-            "default": {
-              "value": "{core.white.a0}",
-              "type": "color"
-            },
             "received": {
               "value": "linear-gradient(132deg,  {core.grey.a8} 11%, {core.white.a0} 43%, {core.grey.a20} 82%)",
               "type": "color"
             },
             "progress": {
               "value": "{core.white.a5}",
-              "type": "color"
-            },
-            "get": {
-              "value": "{core.white.a0}",
               "type": "color"
             }
           },
@@ -2616,12 +2589,6 @@
               "type": "color"
             }
           }
-        }
-      },
-      "banner": {
-        "fill": {
-          "value": "{semantic.gradients.2}",
-          "type": "color"
         }
       },
       "offers-block": {
@@ -2743,10 +2710,6 @@
         }
       },
       "banner": {
-        "fill": {
-          "value": "{semantic.gradients.8}",
-          "type": "color"
-        },
         "border": {
           "value": "{core.white.a0}",
           "type": "color"
@@ -2858,18 +2821,6 @@
     "lootboxes": {
       "coefficient": {
         "card": {
-          "fill": {
-            "normal": {
-              "value": "{core.white.a0}",
-              "type": "color",
-              "description": "Lootboxes"
-            },
-            "hover": {
-              "value": "{core.white.a0}",
-              "type": "color",
-              "description": "Lootboxes"
-            }
-          },
           "border": {
             "normal": {
               "value": "{core.brand-30.a20}",
@@ -2878,23 +2829,6 @@
             },
             "hover": {
               "value": "{core.brand-30.800a50}",
-              "type": "color",
-              "description": "Lootboxes"
-            },
-            "active": {
-              "value": "{core.white.a0}",
-              "type": "color",
-              "description": "Lootboxes"
-            }
-          },
-          "fill-2": {
-            "normal": {
-              "value": "{core.white.a0}",
-              "type": "color",
-              "description": "Lootboxes"
-            },
-            "hover": {
-              "value": "{core.white.a0}",
               "type": "color",
               "description": "Lootboxes"
             },
@@ -2930,23 +2864,6 @@
           }
         },
         "popup": {
-          "fill": {
-            "normal": {
-              "value": "{core.white.a0}",
-              "type": "color",
-              "description": "Lootboxes"
-            },
-            "hover": {
-              "value": "{core.white.a0}",
-              "type": "color",
-              "description": "Lootboxes"
-            },
-            "active": {
-              "value": "{core.brand-30.500}",
-              "type": "color",
-              "description": "Lootboxes"
-            }
-          },
           "border": {
             "normal": {
               "value": "{core.brand-30.a20}",
@@ -2955,23 +2872,6 @@
             },
             "hover": {
               "value": "{core.brand-30.800a50}",
-              "type": "color",
-              "description": "Lootboxes"
-            },
-            "active": {
-              "value": "{core.white.a0}",
-              "type": "color",
-              "description": "Lootboxes"
-            }
-          },
-          "fill-2": {
-            "normal": {
-              "value": "{core.white.a0}",
-              "type": "color",
-              "description": "Lootboxes"
-            },
-            "hover": {
-              "value": "{core.white.a0}",
               "type": "color",
               "description": "Lootboxes"
             },
@@ -3044,23 +2944,20 @@
           "fill-start": {
             "value": "{core.brand-30.50}",
             "type": "color"
+          },
+          "fill-end": {
+            "value": "{semantic.background.brand.secondary.default}",
+            "type": "color"
           }
+        },
+        "background": {
+          "value": "{semantic.background.4}",
+          "type": "color",
+          "description": "Lootboxes"
         }
       }
     },
     "strip": {
-      "progress": {
-        "fill": {
-          "value": "{core.brand-10.a25}",
-          "type": "color",
-          "description": "Lootboxes"
-        },
-        "step": {
-          "value": "{core.brand-10.600}",
-          "type": "color",
-          "description": "Lootboxes"
-        }
-      },
       "header": {
         "overlay": {
           "value": "linear-gradient(91deg, {core.brand-60.800} 0%, {core.brand-60.a0} 98%)",
@@ -3153,10 +3050,6 @@
       "overlay": {
         "value": "{core.grey.a30}",
         "type": "color"
-      },
-      "background": {
-        "value": "{core.brand-60.900}",
-        "type": "color"
       }
     },
     "cashbox": {
@@ -3211,7 +3104,7 @@
         "type": "color"
       },
       "step": {
-        "value": "{core.brand-30.500}",
+        "value": "{semantic.background.brand.secondary.default}",
         "type": "color"
       }
     },
@@ -3219,10 +3112,6 @@
       "notification": {
         "fill": {
           "value": "{core.brand-60.600}",
-          "type": "color"
-        },
-        "illustration": {
-          "value": "{core.brand-30.500}",
           "type": "color"
         },
         "border": {
@@ -3255,11 +3144,6 @@
           "description": "contextual.profile.loyalty_points.fill"
         },
         "points": {
-          "slate-1": {
-            "value": "{core.grey.900}",
-            "type": "color",
-            "description": "contextual.profile.loyalty_points.fill"
-          },
           "slate-2": {
             "value": "{core.grey.700}",
             "type": "color",
@@ -3310,10 +3194,6 @@
         "fill": {
           "active": {
             "value": "{core.brand-60.a30}",
-            "type": "color"
-          },
-          "default": {
-            "value": "{core.white.a0}",
             "type": "color"
           },
           "hover": {
@@ -3399,7 +3279,7 @@
     "accordion": {
       "fill": {
         "1": {
-          "value": "{core.grey.800}",
+          "value": "{semantic.background.field}",
           "type": "color"
         }
       }
@@ -3563,7 +3443,7 @@
     },
     "toast-notifications": {
       "fill": {
-        "value": "{core.white.a100}",
+        "value": "{semantic.background.contrast}",
         "type": "color"
       }
     },
@@ -3610,7 +3490,7 @@
       "fill": {
         "primary": {
           "default": {
-            "value": "{core.grey.800}",
+            "value": "{semantic.background.field}",
             "type": "color"
           },
           "disabled": {
@@ -3674,10 +3554,6 @@
     },
     "ingame": {
       "navmenu": {
-        "fill": {
-          "value": "{semantic.background.2}",
-          "type": "color"
-        },
         "icon": {
           "default": {
             "value": "{core.white.a30}",
@@ -3705,10 +3581,6 @@
           "type": "color"
         },
         "navmenu": {
-          "fill": {
-            "value": "{semantic.background.2}",
-            "type": "color"
-          },
           "close": {
             "fill": {
               "value": "{core.brand-60.900}",
@@ -3759,20 +3631,12 @@
         }
       },
       "left-panel": {
-        "fill": {
-          "value": "{core.brand-60.900}",
-          "type": "color"
-        },
         "border": {
           "value": "{core.white.a8}",
           "type": "color"
         }
       },
       "game-search": {
-        "fill": {
-          "value": "{core.grey.900}",
-          "type": "color"
-        },
         "border": {
           "value": "{core.white.a15}",
           "type": "color"
@@ -3898,7 +3762,7 @@
           "type": "color"
         },
         "fill-filled": {
-          "value": "{core.brand-60.900}",
+          "value": "{semantic.background.footer}",
           "type": "color"
         }
       },
@@ -4031,7 +3895,7 @@
       "item": {
         "fill": {
           "default": {
-            "value": "{core.grey.800}",
+            "value": "{semantic.background.field}",
             "type": "color"
           },
           "selected": {
@@ -4049,7 +3913,7 @@
         }
       },
       "fill": {
-        "value": "{core.grey.800}",
+        "value": "{semantic.background.field}",
         "type": "color"
       },
       "border": {
@@ -4424,14 +4288,6 @@
           }
         }
       },
-      "slider": {
-        "payment-block": {
-          "background": {
-            "value": "{semantic.gradients.8}",
-            "type": "color"
-          }
-        }
-      },
       "title&show-all": {
         "icon": {
           "value": "{semantic.text.default.heading}",
@@ -4487,10 +4343,6 @@
             "type": "color"
           },
           "background": {
-            "fill": {
-              "value": "{core.brand-60.700}",
-              "type": "color"
-            },
             "border": {
               "value": "{core.white.a15}",
               "type": "color"
@@ -4537,7 +4389,7 @@
       "banner": {
         "text-accent": {
           "fill": {
-            "value": "{core.white.a100}",
+            "value": "{semantic.background.contrast}",
             "type": "color"
           },
           "border": {
@@ -4546,7 +4398,7 @@
           }
         },
         "elipse-bg": {
-          "value": "{core.brand-10.a25}",
+          "value": "{semantic.background.brand.primary.disabled}",
           "type": "color"
         }
       },
@@ -4637,7 +4489,7 @@
             "type": "color"
           },
           "active": {
-            "value": "{core.white.a0}",
+            "value": "{semantic.background.transparent}",
             "type": "color"
           }
         },
@@ -4752,6 +4604,10 @@
           "value": "{core.brand-60.700}",
           "type": "color"
         }
+      },
+      "fill": {
+        "value": "{semantic.background.4}",
+        "type": "color"
       }
     },
     "status-icon": {
@@ -4792,7 +4648,7 @@
         },
         "fill": {
           "default": {
-            "value": "{core.white.a0}",
+            "value": "{semantic.background.transparent}",
             "type": "color"
           },
           "hover": {
@@ -4842,7 +4698,7 @@
         }
       },
       "fill": {
-        "value": "{core.grey.800}",
+        "value": "{semantic.background.field}",
         "type": "color"
       },
       "border": {
@@ -4868,7 +4724,7 @@
     },
     "tooltip": {
       "fill": {
-        "value": "{core.white.a100}",
+        "value": "{semantic.background.contrast}",
         "type": "color"
       },
       "text": {
@@ -4972,7 +4828,7 @@
       },
       "elipse": {
         "fill": {
-          "value": "{core.white.a0}",
+          "value": "{semantic.background.transparent}",
           "type": "color"
         }
       },
@@ -5063,11 +4919,6 @@
           }
         },
         "label": {
-          "fill": {
-            "value": "{core.white.a100}",
-            "type": "color",
-            "description": "Tiket"
-          },
           "text": {
             "value": "{core.brand-60.600}",
             "type": "color",
@@ -5097,11 +4948,6 @@
         }
       },
       "zero-block": {
-        "fill": {
-          "value": "{semantic.background.5}",
-          "type": "color",
-          "description": "zero block"
-        },
         "border": {
           "value": "{core.white.a0}",
           "type": "color",
@@ -5139,13 +4985,6 @@
           "description": "status-inactive"
         }
       },
-      "cart": {
-        "fill": {
-          "value": "{semantic.gradients.9}",
-          "type": "color",
-          "description": "status-inactive"
-        }
-      },
       "provider-label": {
         "default": {
           "value": "{core.grey.a30}",
@@ -5157,6 +4996,13 @@
       "card": {
         "fill": {
           "value": "{core.brand-60.a20}",
+          "type": "color",
+          "description": "status-inactive"
+        }
+      },
+      "banner": {
+        "fill": {
+          "value": "{semantic.background.5}",
           "type": "color",
           "description": "status-inactive"
         }
@@ -5264,37 +5110,13 @@
     },
     "sticky-notifications": {
       "fill": {
-        "value": "{core.white.a100}",
+        "value": "{semantic.background.contrast}",
         "type": "color"
       }
     },
     "error-pages": {
       "background-gradient-top": {
         "value": "linear-gradient(180deg, {core.brand-30.600a25} 0%, {core.grey.a20} 46%)",
-        "type": "color"
-      },
-      "background-gradient-bottom": {
-        "value": "{core.white.a0}",
-        "type": "color"
-      }
-    },
-    "onboarding": {
-      "progress-button": {
-        "progress": {
-          "step": {
-            "value": "{core.brand-10.600}",
-            "type": "color"
-          }
-        },
-        "fill": {
-          "value": "{semantic.gradients.4}",
-          "type": "color"
-        }
-      }
-    },
-    "payment-method": {
-      "fill": {
-        "value": "{core.white.a100}",
         "type": "color"
       }
     },
@@ -5981,11 +5803,6 @@
         "type": "color",
         "description": "+gradients.Emerald 600"
       },
-      "11": {
-        "value": "{core.brand-60.900}",
-        "type": "color",
-        "description": "+gradients.Black 600"
-      },
       "12": {
         "value": "radial-gradient(50% 50% at 50% 50%, {core.brand-60.a30} 0%, {core.brand-60.a0} 100%)",
         "type": "color",
@@ -6146,7 +5963,7 @@
         "description": "text input 2"
       },
       "page": {
-        "value": "{semantic.gradients.11}",
+        "value": "{core.brand-60.900}",
         "type": "color"
       },
       "banner": {
@@ -6179,6 +5996,18 @@
         "value": "{core.white.a0}",
         "type": "color",
         "description": "Єдиний прозорий колір: вимкнені тіні, обведення, дивайдери"
+      },
+      "contrast": {
+        "value": "{core.white.a100}",
+        "type": "color"
+      },
+      "field": {
+        "value": "{core.grey.800}",
+        "type": "color"
+      },
+      "card-ghost": {
+        "value": "{core.white.a0}",
+        "type": "color"
       }
     },
     "icon": {

@@ -767,10 +767,6 @@
     "button": {
       "primary": {
         "fill": {
-          "default": {
-            "value": "linear-gradient(180deg, #E51126 0%, #A1003D 100%)",
-            "type": "color"
-          },
           "hover": {
             "value": "linear-gradient(180deg, #F03D4F 0%, #A6194E 100%)",
             "type": "color"
@@ -823,10 +819,6 @@
       },
       "secondary": {
         "fill": {
-          "default": {
-            "value": "{core.brand-30.500}",
-            "type": "color"
-          },
           "active": {
             "value": "{contextual.button.secondary.fill.hover}",
             "type": "color"
@@ -1152,14 +1144,6 @@
         }
       }
     },
-    "accordion": {
-      "fill": {
-        "1": {
-          "value": "{core.brand-60.700}",
-          "type": "color"
-        }
-      }
-    },
     "filter&sort": {
       "hidden": {
         "border": {
@@ -1179,14 +1163,6 @@
           },
           "filled": {
             "value": "{core.white.a100}",
-            "type": "color"
-          }
-        }
-      },
-      "fill": {
-        "primary": {
-          "default": {
-            "value": "{core.brand-60.700}",
             "type": "color"
           }
         }
@@ -1304,19 +1280,11 @@
     "dropdown-menu": {
       "item": {
         "fill": {
-          "default": {
-            "value": "{core.brand-60.700}",
-            "type": "color"
-          },
           "selected": {
             "value": "{core.brand-60.a20}",
             "type": "color"
           }
         }
-      },
-      "fill": {
-        "value": "{core.brand-60.700}",
-        "type": "color"
       },
       "border": {
         "value": "{core.brand-60.400}",
@@ -1467,10 +1435,6 @@
       "winning-now": {
         "card": {
           "background": {
-            "fill": {
-              "value": "{core.brand-60.800}",
-              "type": "color"
-            },
             "border": {
               "value": "{core.white.a10}",
               "type": "color"
@@ -1607,10 +1571,6 @@
           "value": "{core.brand-60.200}",
           "type": "color"
         }
-      },
-      "fill": {
-        "value": "{core.brand-60.700}",
-        "type": "color"
       },
       "border": {
         "value": "{core.brand-60.400}",
@@ -1879,6 +1839,10 @@
             }
           }
         }
+      },
+      "field": {
+        "value": "{core.brand-60.700}",
+        "type": "color"
       }
     },
     "gradients": {

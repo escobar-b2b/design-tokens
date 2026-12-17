@@ -6304,7 +6304,7 @@
         },
         "icon": {
           "primary": {
-            "value": "{core.validation.info.600}",
+            "value": "{core.validation.info.500}",
             "type": "color"
           }
         },

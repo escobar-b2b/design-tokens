@@ -404,14 +404,6 @@
         },
         "type": "border"
       },
-      "validation": {
-        "value": {
-          "color": "{contextual.input.border-color.validation}",
-          "width": "{border-width.025}",
-          "style": "solid"
-        },
-        "type": "border"
-      },
       "disabled": {
         "value": {
           "color": "{contextual.input.border-color.disabled}",
@@ -494,33 +486,9 @@
       }
     },
     "toast": {
-      "success": {
-        "value": {
-          "color": "{contextual.notifications.toast.type-color.success}",
-          "width": "{border-width.050}",
-          "style": "solid"
-        },
-        "type": "border"
-      },
       "error": {
         "value": {
-          "color": "{contextual.notifications.toast.type-color.error}",
-          "width": "{border-width.050}",
-          "style": "solid"
-        },
-        "type": "border"
-      },
-      "warning": {
-        "value": {
-          "color": "{semantic.status.warning.border.primary}",
-          "width": "{border-width.050}",
-          "style": "solid"
-        },
-        "type": "border"
-      },
-      "info": {
-        "value": {
-          "color": "{contextual.notifications.toast.type-color.info}",
+          "color": "{semantic.status.error.border.primary}",
           "width": "{border-width.050}",
           "style": "solid"
         },
@@ -2669,26 +2637,6 @@
           "type": "color"
         }
       },
-      "toast": {
-        "type-color": {
-          "success": {
-            "value": "{core.validation.success.500}",
-            "type": "color"
-          },
-          "error": {
-            "value": "{core.validation.danger.500}",
-            "type": "color"
-          },
-          "info": {
-            "value": "{core.brand-preset.validation.info}",
-            "type": "color"
-          }
-        },
-        "icon": {
-          "value": "{semantic.icon.brand.on-brand-secondary}",
-          "type": "color"
-        }
-      },
       "devider": {
         "value": "rgba(57, 38, 2, 0.10)",
         "type": "color"
@@ -3021,29 +2969,29 @@
       "status": {
         "fill": {
           "success": {
-            "value": "{core.validation.success.600}",
+            "value": "{semantic.status.success.bg.primary}",
             "type": "color"
           },
           "error-2": {
-            "value": "{core.validation.danger.600}",
+            "value": "{semantic.status.error.bg.primary}",
             "type": "color"
           }
         },
         "border": {
           "success": {
-            "value": "{core.validation.success.a30}",
+            "value": "{semantic.status.success.border.secondary}",
             "type": "color"
           },
           "error": {
-            "value": "{core.validation.danger.a30}",
+            "value": "{semantic.status.error.border.secondary}",
             "type": "color"
           },
           "pending": {
-            "value": "{core.validation.warning.600a30}",
+            "value": "{semantic.status.warning.border.secondary}",
             "type": "color"
           },
           "on-review": {
-            "value": "{core.validation.warning.a30}",
+            "value": "{semantic.status.warning.border.secondary}",
             "type": "color"
           }
         }
@@ -3354,7 +3302,7 @@
           "type": "color"
         },
         "validation": {
-          "value": "{semantic.border.static.validation}",
+          "value": "{semantic.status.error.border.primary}",
           "type": "color"
         },
         "disabled": {
@@ -3630,7 +3578,7 @@
             "type": "color"
           },
           "validation": {
-            "value": "{core.validation.danger.500}",
+            "value": "{semantic.status.error.border.primary}",
             "type": "color"
           },
           "disabled": {
@@ -3648,7 +3596,7 @@
             "type": "color"
           },
           "validation": {
-            "value": "{core.validation.danger.500}",
+            "value": "{semantic.status.error.icon.primary}",
             "type": "color"
           },
           "disabled": {
@@ -4321,11 +4269,11 @@
         },
         "indicator": {
           "success": {
-            "value": "{core.validation.success.a20}",
+            "value": "{semantic.status.success.bg.secondary}",
             "type": "color"
           },
           "error": {
-            "value": "{core.validation.danger.a20}",
+            "value": "{semantic.status.error.bg.secondary}",
             "type": "color"
           },
           "progress": {
@@ -4380,7 +4328,7 @@
     "status-icon": {
       "success": {
         "fill": {
-          "value": "linear-gradient(180deg, {core.validation.success.a10} 0%, {core.validation.success.a0} 100%)",
+          "value": "{semantic.status.success.bg.secondary}",
           "type": "color"
         }
       },
@@ -4390,13 +4338,13 @@
           "type": "color"
         },
         "fill": {
-          "value": "linear-gradient(180deg, {core.validation.danger.a10} 0%, {core.validation.danger.a0} 100%)",
+          "value": "{semantic.status.error.bg.secondary}",
           "type": "color"
         }
       },
       "warning": {
         "fill": {
-          "value": "linear-gradient(180deg, {core.validation.warning.a10} 0%, {core.validation.warning.a0} 100%)",
+          "value": "{semantic.status.warning.bg.secondary}",
           "type": "color"
         }
       }
@@ -4824,7 +4772,7 @@
       },
       "badge": {
         "fill": {
-          "value": "{core.validation.danger.500}",
+          "value": "{semantic.status.error.bg.primary}",
           "type": "color"
         }
       },
@@ -5910,24 +5858,6 @@
           "description": "Темний текст на світлих плашках (тултіп, стікі-нотифікація, таймер)"
         }
       },
-      "danger": {
-        "static": {
-          "value": "{core.validation.danger.600}",
-          "type": "color"
-        }
-      },
-      "success": {
-        "static": {
-          "value": "{core.validation.success.600}",
-          "type": "color"
-        }
-      },
-      "warning": {
-        "static": {
-          "value": "{core.validation.warning.600}",
-          "type": "color"
-        }
-      },
       "banner-cart": {
         "primary": {
           "value": "{core.white.a100}",
@@ -6053,10 +5983,6 @@
         },
         "active": {
           "value": "{core.white.a100}",
-          "type": "color"
-        },
-        "validation": {
-          "value": "{core.validation.danger.500}",
           "type": "color"
         },
         "disabled": {
@@ -6239,6 +6165,19 @@
             "value": "{core.validation.warning.500}",
             "type": "color",
             "description": "emphasizing"
+          },
+          "secondary": {
+            "value": "{core.validation.warning.500}",
+            "type": "color",
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "0.3",
+                  "space": "lch"
+                }
+              }
+            }
           }
         }
       },
@@ -6274,6 +6213,19 @@
             "value": "{core.validation.success.500}",
             "type": "color",
             "description": "emphasizing"
+          },
+          "secondary": {
+            "value": "{core.validation.success.500}",
+            "type": "color",
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "0.3",
+                  "space": "lch"
+                }
+              }
+            }
           }
         }
       },
@@ -6287,10 +6239,19 @@
         "bg": {
           "secondary": {
             "value": "{core.validation.danger.500}",
-            "type": "color"
+            "type": "color",
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "0.1",
+                  "space": "lch"
+                }
+              }
+            }
           },
           "primary": {
-            "value": "{core.validation.danger.a10}",
+            "value": "{core.validation.danger.500}",
             "type": "color"
           }
         },
@@ -6304,6 +6265,19 @@
           "primary": {
             "value": "{core.validation.danger.500}",
             "type": "color"
+          },
+          "secondary": {
+            "value": "{core.validation.danger.500}",
+            "type": "color",
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "0.3",
+                  "space": "lch"
+                }
+              }
+            }
           }
         }
       },

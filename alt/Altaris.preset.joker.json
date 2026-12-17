@@ -1030,12 +1030,6 @@
           "value": "{core.brand-60.200}",
           "type": "color"
         }
-      },
-      "toast": {
-        "icon": {
-          "value": "{core.brand-60.700}",
-          "type": "color"
-        }
       }
     },
     "cashbox": {

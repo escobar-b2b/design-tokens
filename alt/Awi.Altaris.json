@@ -837,17 +837,6 @@
         }
       }
     },
-    "icon-graphic-bonus": {
-      "value": {
-        "x": "{depth.0}",
-        "y": "{depth.0}",
-        "blur": "{blur.100}",
-        "spread": "{depth.0}",
-        "color": "{core.white.a30}",
-        "type": "innerShadow"
-      },
-      "type": "boxShadow"
-    },
     "input": {
       "default": {
         "value": "{shadow.drop.small}",
@@ -2243,10 +2232,6 @@
         "border": {
           "value": "{core.white.a5}",
           "type": "color"
-        },
-        "icon": {
-          "value": "{core.brand-30.500}",
-          "type": "color"
         }
       },
       "glow": {
@@ -2264,20 +2249,8 @@
       "verification-status": {
         "time": {
           "icon": {
-            "default": {
-              "value": "{core.brand-30.500}",
-              "type": "color"
-            },
             "animation": {
               "value": "conic-gradient(from 80deg at 50% 50%, {core.brand-30.500} 0deg, {core.brand-30.700a0} 360deg)",
-              "type": "color"
-            }
-          }
-        },
-        "error": {
-          "icon": {
-            "default": {
-              "value": "{core.validation.danger.600}",
               "type": "color"
             }
           }
@@ -2333,34 +2306,16 @@
     },
     "icon-graphic": {
       "slate-1": {
-        "fill": {
-          "default": {
-            "value": "{core.brand-30.50}",
-            "type": "color"
-          }
-        },
         "border": {
           "default": {
             "value": "{core.brand-30.200}",
             "type": "color"
-          },
-          "hover": {
-            "value": "{core.brand-30.100}",
-            "type": "color"
           }
         }
-      },
-      "icon-text": {
-        "value": "{semantic.icon.static.primary}",
-        "type": "color"
       },
       "slate-2": {
         "fill": {
           "default": {
-            "value": "{core.white.a30}",
-            "type": "color"
-          },
-          "hover": {
             "value": "{core.white.a30}",
             "type": "color"
           }
@@ -2379,28 +2334,10 @@
             }
           }
         },
-        "icon-text": {
-          "value": "{semantic.text.static.primary}",
-          "type": "color"
-        },
         "slate2": {
           "fill": {
             "active": {
               "value": "{core.white.a1}",
-              "type": "color"
-            },
-            "inactive": {
-              "value": "{core.white.a1}",
-              "type": "color"
-            }
-          }
-        }
-      },
-      "deals": {
-        "slate1": {
-          "fill": {
-            "active": {
-              "value": "{core.white.a30}",
               "type": "color"
             }
           }
@@ -2699,10 +2636,6 @@
       "bottom": {
         "fill": {
           "value": "{semantic.gradients.8}",
-          "type": "color"
-        },
-        "icon": {
-          "value": "{core.brand-60.400}",
           "type": "color"
         },
         "border": {
@@ -3126,15 +3059,6 @@
             "type": "color"
           }
         }
-      },
-      "balance-card": {
-        "icon": {
-          "background": {
-            "value": "{core.grey.50}",
-            "type": "color",
-            "description": "gradients.yellow 50"
-          }
-        }
       }
     },
     "loyalty": {
@@ -3460,18 +3384,6 @@
       }
     },
     "ingame": {
-      "navmenu": {
-        "icon": {
-          "default": {
-            "value": "{core.white.a30}",
-            "type": "color"
-          },
-          "active": {
-            "value": "{core.brand-30.500}",
-            "type": "color"
-          }
-        }
-      },
       "mob": {
         "menu-btn": {
           "fill": {
@@ -3491,10 +3403,6 @@
           "close": {
             "fill": {
               "value": "{core.brand-60.900}",
-              "type": "color"
-            },
-            "icon": {
-              "value": "{core.brand-30.500}",
               "type": "color"
             }
           },
@@ -3541,14 +3449,6 @@
         "border": {
           "value": "{core.white.a15}",
           "type": "color"
-        }
-      },
-      "view-mode": {
-        "icon": {
-          "primari": {
-            "value": "{core.white.a100}",
-            "type": "color"
-          }
         }
       }
     },
@@ -4094,10 +3994,6 @@
             "default": {
               "value": "{semantic.text.default.primary}",
               "type": "color"
-            },
-            "hover-active": {
-              "value": "{core.brand-30.500}",
-              "type": "color"
             }
           },
           "border": {
@@ -4148,10 +4044,6 @@
             }
           },
           "icon": {
-            "default": {
-              "value": "{core.brand-60.400}",
-              "type": "color"
-            },
             "hover-active": {
               "value": "{core.brand-30.500}",
               "type": "color"
@@ -4200,10 +4092,6 @@
         },
         "item": {
           "icon": {
-            "bg": {
-              "value": "{core.brand-10.800}",
-              "type": "color"
-            },
             "stroke": {
               "1": {
                 "value": "linear-gradient(180deg, {core.white.a100} 0%, {core.brand-10.500} 56%, {core.brand-10.100} 100%)",
@@ -4215,14 +4103,6 @@
               },
               "3": {
                 "value": "{core.brand-10.a25}",
-                "type": "color"
-              },
-              "4": {
-                "value": "{core.brand-10.500}",
-                "type": "color"
-              },
-              "5": {
-                "value": "{core.brand-10.500}",
                 "type": "color"
               }
             }
@@ -4400,11 +4280,11 @@
             "type": "color"
           },
           "active": {
-            "value": "{core.brand-30.500}",
+            "value": "{semantic.icon.banner-cart.accent}",
             "type": "color"
           },
           "default": {
-            "value": "{core.brand-60.400}",
+            "value": "{semantic.icon.subtle}",
             "type": "color"
           }
         }
@@ -4506,7 +4386,7 @@
       },
       "error": {
         "icon": {
-          "value": "{core.validation.danger.500}",
+          "value": "{semantic.status.error.icon.primary}",
           "type": "color"
         },
         "fill": {
@@ -4669,7 +4549,7 @@
       },
       "icon": {
         "1": {
-          "value": "{core.white.a30}",
+          "value": "{semantic.icon.faded}",
           "type": "color"
         }
       },
@@ -4954,7 +4834,7 @@
           "type": "color"
         },
         "active": {
-          "value": "{core.brand-30.500}",
+          "value": "{semantic.icon.banner-cart.accent}",
           "type": "color"
         }
       }
@@ -5040,16 +4920,6 @@
         "value": "linear-gradient(180deg, {core.white.a0} 0%, {core.white.a20} 50%, {core.white.a0} 100%);",
         "type": "color",
         "description": "Skeleton gradient stop 2"
-      }
-    },
-    "list-item": {
-      "icon": {
-        "primary": {
-          "active": {
-            "value": "{core.brand-30.500}",
-            "type": "color"
-          }
-        }
       }
     }
   },
@@ -5934,11 +5804,17 @@
           "type": "color"
         }
       },
-      "success": {
-        "default": {
-          "value": "{core.validation.success.500}",
-          "type": "color"
-        }
+      "accent": {
+        "value": "{core.brand-30.500}",
+        "type": "color"
+      },
+      "subtle": {
+        "value": "{core.brand-60.400}",
+        "type": "color"
+      },
+      "faded": {
+        "value": "{core.white.a30}",
+        "type": "color"
       }
     },
     "text": {
@@ -6485,10 +6361,6 @@
         "icon": {
           "secondary": {
             "value": "{core.validation.info.500}",
-            "type": "color"
-          },
-          "primary": {
-            "value": "{core.validation.info.600}",
             "type": "color"
           }
         }

@@ -942,16 +942,6 @@
         }
       }
     },
-    "icon-graphic": {
-      "slate-1": {
-        "fill": {
-          "default": {
-            "value": "{core.white.a100}",
-            "type": "color"
-          }
-        }
-      }
-    },
     "hall-of-fame": {
       "player-number": {
         "fill": {

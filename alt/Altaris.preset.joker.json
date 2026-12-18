@@ -798,7 +798,15 @@
             "type": "color"
           },
           "active": {
-            "value": "{semantic.background.brand.tertiary.active}",
+            "value": "{core.white.a20}",
+            "type": "color"
+          },
+          "default": {
+            "value": "{core.white.a20}",
+            "type": "color"
+          },
+          "disabled": {
+            "value": "{core.white.a8}",
             "type": "color"
           }
         },
@@ -829,6 +837,40 @@
           },
           "hover": {
             "value": "{core.white.a100}",
+            "type": "color"
+          }
+        },
+        "fill": {
+          "active": {
+            "value": "{core.white.a20}",
+            "type": "color"
+          },
+          "default": {
+            "value": "{core.white.a20}",
+            "type": "color"
+          },
+          "disabled": {
+            "value": "{core.white.a8}",
+            "type": "color"
+          },
+          "hover": {
+            "value": "{core.white.a30}",
+            "type": "color"
+          }
+        }
+      },
+      "outlined-accent": {
+        "fill": {
+          "active": {
+            "value": "{core.white.a20}",
+            "type": "color"
+          },
+          "disabled": {
+            "value": "{core.white.a8}",
+            "type": "color"
+          },
+          "hover": {
+            "value": "{core.white.a30}",
             "type": "color"
           }
         }
@@ -942,14 +984,6 @@
         }
       }
     },
-    "hall-of-fame": {
-      "player-number": {
-        "fill": {
-          "value": "{core.brand-60.700}",
-          "type": "color"
-        }
-      }
-    },
     "achivments": {
       "card": {
         "fiill": {
@@ -970,10 +1004,6 @@
     },
     "mobile-application": {
       "reviews": {
-        "fill": {
-          "value": "{core.brand-60.a20}",
-          "type": "color"
-        },
         "border": {
           "value": "linear-gradient(177deg, {core.white.a30} 3%, {core.white.a0} 98%)",
           "type": "color"
@@ -1021,10 +1051,6 @@
         "value": "{core.white.a10}",
         "type": "color"
       },
-      "fill": {
-        "value": "{core.brand-60.700}",
-        "type": "color"
-      },
       "text": {
         "secondary": {
           "value": "{core.brand-60.200}",
@@ -1033,12 +1059,6 @@
       }
     },
     "cashbox": {
-      "bonus": {
-        "fill": {
-          "value": "{core.brand-60.700}",
-          "type": "color"
-        }
-      },
       "support-block": {
         "border": {
           "value": "{core.brand-60.400}",
@@ -1151,10 +1171,6 @@
         }
       },
       "notification": {
-        "fill1": {
-          "value": "{core.brand-10.500}",
-          "type": "color"
-        },
         "text": {
           "value": "{core.white.a100}",
           "type": "color"
@@ -1358,10 +1374,6 @@
       },
       "thumb-providers": {
         "background": {
-          "fill": {
-            "value": "{core.brand-60.700}",
-            "type": "color"
-          },
           "border": {
             "value": "{core.brand-60.a50}",
             "type": "color"
@@ -1396,12 +1408,6 @@
         "text": {
           "default": {
             "value": "{semantic.text.default.heading}",
-            "type": "color"
-          }
-        },
-        "new": {
-          "fill": {
-            "value": "{core.brand-10.500}",
             "type": "color"
           }
         },
@@ -1508,11 +1514,6 @@
       }
     },
     "segment-control": {
-      "fill": {
-        "value": "{core.brand-60.700}",
-        "type": "color",
-        "description": "Segment Control"
-      },
       "item": {
         "fill": {
           "active": {
@@ -1612,13 +1613,6 @@
             }
           }
         }
-      },
-      "prize": {
-        "fill": {
-          "value": "{core.brand-60.700}",
-          "type": "color",
-          "description": "status-inactive"
-        }
       }
     },
     "thumb-games ": {
@@ -1640,20 +1634,14 @@
       },
       "show-more": {
         "normal": {
-          "fill": {
-            "value": "{core.brand-30.500}",
-            "type": "color"
-          },
           "text": {
             "value": "{core.brand-60.900}",
             "type": "color"
           }
         },
-        "smaller": {
-          "fill": {
-            "value": "{core.brand-30.500}",
-            "type": "color"
-          }
+        "fill": {
+          "value": "{core.brand-30.500}",
+          "type": "color"
         }
       }
     },
@@ -1704,38 +1692,6 @@
         "value": "{semantic.background.page}",
         "type": "color"
       },
-      "brand": {
-        "primary": {
-          "active": {
-            "value": "linear-gradient(180deg, #EF0A3C 0%, #71000F 100%)",
-            "type": "color"
-          }
-        },
-        "secondary": {
-          "default": {
-            "value": "{core.brand-30.500}",
-            "type": "color"
-          }
-        },
-        "tertiary": {
-          "default": {
-            "value": "{core.white.a20}",
-            "type": "color"
-          },
-          "hover": {
-            "value": "{core.white.a30}",
-            "type": "color"
-          },
-          "active": {
-            "value": "{core.white.a20}",
-            "type": "color"
-          },
-          "disabled": {
-            "value": "{core.white.a8}",
-            "type": "color"
-          }
-        }
-      },
       "slate-3": {
         "value": "{core.brand-60.a15}",
         "type": "color",
@@ -1757,6 +1713,25 @@
       "field": {
         "value": "{core.brand-60.700}",
         "type": "color"
+      },
+      "plate": {
+        "value": "{core.brand-60.700}",
+        "type": "color"
+      },
+      "accent": {
+        "subtle": {
+          "value": "{core.brand-30.200}",
+          "type": "color",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "type": "alpha",
+                "value": "0.15",
+                "space": "lch"
+              }
+            }
+          }
+        }
       }
     },
     "gradients": {

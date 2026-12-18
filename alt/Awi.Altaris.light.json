@@ -404,14 +404,6 @@
         },
         "type": "border"
       },
-      "validation": {
-        "value": {
-          "color": "{contextual.input.border-color.validation}",
-          "width": "{border-width.025}",
-          "style": "solid"
-        },
-        "type": "border"
-      },
       "disabled": {
         "value": {
           "color": "{contextual.input.border-color.disabled}",
@@ -494,33 +486,9 @@
       }
     },
     "toast": {
-      "success": {
-        "value": {
-          "color": "{contextual.notifications.toast.type-color.success}",
-          "width": "{border-width.050}",
-          "style": "solid"
-        },
-        "type": "border"
-      },
       "error": {
         "value": {
-          "color": "{contextual.notifications.toast.type-color.error}",
-          "width": "{border-width.050}",
-          "style": "solid"
-        },
-        "type": "border"
-      },
-      "warning": {
-        "value": {
-          "color": "{semantic.status.warning.border.primary}",
-          "width": "{border-width.050}",
-          "style": "solid"
-        },
-        "type": "border"
-      },
-      "info": {
-        "value": {
-          "color": "{contextual.notifications.toast.type-color.info}",
+          "color": "{semantic.status.error.border.primary}",
           "width": "{border-width.050}",
           "style": "solid"
         },
@@ -1780,19 +1748,19 @@
       "primary": {
         "fill": {
           "default": {
-            "value": "{semantic.background.brand.primary.default}",
+            "value": "{semantic.gradients.4}",
             "type": "color"
           },
           "hover": {
-            "value": "{semantic.background.brand.primary.hover}",
+            "value": "{core.brand-10.600}",
             "type": "color"
           },
           "active": {
-            "value": "{semantic.background.brand.primary.active}",
+            "value": "{semantic.gradients.5}",
             "type": "color"
           },
           "disabled": {
-            "value": "{semantic.background.brand.primary.disabled}",
+            "value": "{core.brand-10.a25}",
             "type": "color"
           }
         },
@@ -1836,7 +1804,7 @@
       "tertiary": {
         "fill": {
           "default": {
-            "value": "{semantic.background.brand.tertiary.default}",
+            "value": "{core.white.a70}",
             "type": "color"
           },
           "hover": {
@@ -1848,7 +1816,7 @@
             "type": "color"
           },
           "disabled": {
-            "value": "{semantic.background.brand.tertiary.disabled}",
+            "value": "{core.white.a70}",
             "type": "color"
           }
         },
@@ -1892,11 +1860,11 @@
       "secondary": {
         "fill": {
           "default": {
-            "value": "{semantic.background.brand.secondary.default}",
+            "value": "{semantic.background.accent.default}",
             "type": "color"
           },
           "hover": {
-            "value": "{core.brand-30.300}",
+            "value": "{semantic.background.accent.hover}",
             "type": "color"
           },
           "active": {
@@ -1957,19 +1925,19 @@
       "ghost-popup": {
         "fill": {
           "default": {
-            "value": "{semantic.background.brand.ghost-popup.default}",
+            "value": "{core.white.a70}",
             "type": "color"
           },
           "hover": {
-            "value": "{semantic.background.brand.ghost-popup.hover}",
+            "value": "{core.white.a70}",
             "type": "color"
           },
           "active": {
-            "value": "{semantic.background.brand.ghost-popup.active}",
+            "value": "{core.white.a70}",
             "type": "color"
           },
           "disabled": {
-            "value": "{semantic.background.brand.ghost-popup.disabled}",
+            "value": "{core.white.a70}",
             "type": "color"
           }
         },
@@ -2013,15 +1981,15 @@
       "outlined-accent": {
         "fill": {
           "hover": {
-            "value": "{semantic.background.brand.ghost-popup.hover}",
+            "value": "{core.white.a70}",
             "type": "color"
           },
           "active": {
-            "value": "{semantic.background.brand.ghost-popup.active}",
+            "value": "{core.white.a70}",
             "type": "color"
           },
           "disabled": {
-            "value": "{semantic.background.brand.ghost-popup.disabled}",
+            "value": "{core.white.a70}",
             "type": "color"
           }
         },
@@ -2138,7 +2106,7 @@
       },
       "popup": {
         "fill": {
-          "value": "linear-gradient(180deg, {core.brand-preset.white} 0%, {core.brand-preset.white} 51.44%, {core.brand-60.50} 100%)",
+          "value": "{contextual.popup.fill}",
           "type": "color"
         },
         "multiplier": {
@@ -2299,15 +2267,11 @@
         "standard": {
           "value": "{semantic.background.6}",
           "type": "color"
-        },
-        "hover": {
-          "value": "{core.brand-30.300}",
-          "type": "color"
         }
       },
       "progress": {
         "fill": {
-          "value": "{core.brand-30.a15}",
+          "value": "{semantic.background.accent.subtle}",
           "type": "color"
         },
         "step": {
@@ -2335,27 +2299,9 @@
       }
     },
     "hall-of-fame": {
-      "tabs": {
-        "border": {
-          "default": {
-            "value": "{core.white.a0}",
-            "type": "color"
-          }
-        },
-        "fill": {
-          "default": {
-            "value": "{core.white.a0}",
-            "type": "color"
-          },
-          "hover": {
-            "value": "{core.white.a0}",
-            "type": "color"
-          }
-        }
-      },
       "player-number": {
         "fill": {
-          "value": "{core.brand-60.a5}",
+          "value": "{semantic.background.plate}",
           "type": "color"
         }
       }
@@ -2364,7 +2310,7 @@
       "status": {
         "fill": {
           "done": {
-            "value": "{core.brand-30.600}",
+            "value": "{semantic.background.brand.emphasizing.default.secondary}",
             "type": "color"
           },
           "activation": {
@@ -2429,7 +2375,7 @@
               "type": "color"
             },
             "progress": {
-              "value": "{core.white.a100}",
+              "value": "{semantic.background.surface-subtle}",
               "type": "color"
             }
           },
@@ -2454,7 +2400,7 @@
       "first-block": {
         "fill": {
           "primary": {
-            "value": "{core.brand-30.a10}",
+            "value": "{semantic.gradients.1}",
             "type": "color"
           },
           "secondary": {
@@ -2477,7 +2423,7 @@
     "mobile-application": {
       "reviews": {
         "fill": {
-          "value": "{core.white.a100}",
+          "value": "{semantic.background.field}",
           "type": "color"
         },
         "border": {
@@ -2518,7 +2464,7 @@
             "type": "color"
           },
           "active": {
-            "value": "{semantic.background.brand.primary.default}",
+            "value": "{semantic.gradients.4}",
             "type": "color"
           },
           "text": {
@@ -2589,7 +2535,7 @@
       },
       "button": {
         "fill": {
-          "value": "{semantic.background.brand.primary.default}",
+          "value": "{semantic.gradients.4}",
           "type": "color"
         }
       }
@@ -2597,7 +2543,7 @@
     "messages": {
       "bottom": {
         "fill": {
-          "value": "{core.white.a100}",
+          "value": "{semantic.background.surface}",
           "type": "color"
         },
         "border": {
@@ -2608,7 +2554,7 @@
     },
     "notifications": {
       "fill": {
-        "value": "{core.white.a100}",
+        "value": "{semantic.background.surface}",
         "type": "color"
       },
       "popover-action": {
@@ -2628,26 +2574,6 @@
       "text": {
         "secondary": {
           "value": "{semantic.text.default.secondary}",
-          "type": "color"
-        }
-      },
-      "toast": {
-        "type-color": {
-          "success": {
-            "value": "{core.validation.success.500}",
-            "type": "color"
-          },
-          "error": {
-            "value": "{core.validation.danger.500}",
-            "type": "color"
-          },
-          "info": {
-            "value": "{core.brand-preset.validation.info}",
-            "type": "color"
-          }
-        },
-        "icon": {
-          "value": "{core.white.a100}",
           "type": "color"
         }
       },
@@ -2817,7 +2743,7 @@
       },
       "model-overview": {
         "background": {
-          "value": "{core.white.a100}",
+          "value": "{semantic.background.surface-subtle}",
           "type": "color"
         },
         "border": {
@@ -2827,11 +2753,6 @@
       }
     },
     "popover": {
-      "fill": {
-        "value": "{core.brand-30.300}",
-        "type": "color",
-        "description": "Lootboxes"
-      },
       "icon": {
         "fill": {
           "value": "{core.brand-60.600}",
@@ -2849,7 +2770,7 @@
     "cashbox": {
       "bonus": {
         "fill": {
-          "value": "{core.white.a100}",
+          "value": "{semantic.background.surface}",
           "type": "color"
         },
         "elipse": {
@@ -2898,7 +2819,7 @@
         "type": "color"
       },
       "step": {
-        "value": "{semantic.background.brand.secondary.default}",
+        "value": "{core.brand-30.500}",
         "type": "color"
       }
     },
@@ -2944,29 +2865,29 @@
       "status": {
         "fill": {
           "success": {
-            "value": "{core.validation.success.600}",
+            "value": "{semantic.status.success.bg.primary}",
             "type": "color"
           },
           "error-2": {
-            "value": "{core.validation.danger.600}",
+            "value": "{semantic.status.error.bg.primary}",
             "type": "color"
           }
         },
         "border": {
           "success": {
-            "value": "{core.validation.success.a30}",
+            "value": "{semantic.status.success.border.secondary}",
             "type": "color"
           },
           "error": {
-            "value": "{core.validation.danger.a30}",
+            "value": "{semantic.status.error.border.secondary}",
             "type": "color"
           },
           "pending": {
-            "value": "{core.validation.warning.600a30}",
+            "value": "{semantic.status.warning.border.secondary}",
             "type": "color"
           },
           "on-review": {
-            "value": "{core.validation.warning.a30}",
+            "value": "{semantic.status.warning.border.secondary}",
             "type": "color"
           }
         }
@@ -2975,10 +2896,6 @@
         "fill": {
           "active": {
             "value": "{core.brand-30.a20}",
-            "type": "color"
-          },
-          "hover": {
-            "value": "{core.white.a0}",
             "type": "color"
           }
         }
@@ -3185,7 +3102,7 @@
     },
     "content": {
       "fill": {
-        "value": "{core.white.a100}",
+        "value": "{semantic.background.card-ghost}",
         "type": "color"
       }
     },
@@ -3292,7 +3209,7 @@
           "type": "color"
         },
         "validation": {
-          "value": "{semantic.border.static.validation}",
+          "value": "{semantic.status.error.border.primary}",
           "type": "color"
         },
         "disabled": {
@@ -3507,7 +3424,7 @@
       },
       "notification": {
         "fill1": {
-          "value": "{core.validation.danger.500}",
+          "value": "{semantic.status.error.bg.primary}",
           "type": "color"
         },
         "text": {
@@ -3568,7 +3485,7 @@
             "type": "color"
           },
           "validation": {
-            "value": "{core.validation.danger.500}",
+            "value": "{semantic.status.error.border.primary}",
             "type": "color"
           },
           "disabled": {
@@ -3586,7 +3503,7 @@
             "type": "color"
           },
           "validation": {
-            "value": "{core.validation.danger.500}",
+            "value": "{semantic.status.error.icon.primary}",
             "type": "color"
           },
           "disabled": {
@@ -3701,12 +3618,6 @@
         "step": {
           "value": "linear-gradient(90deg, {core.brand-30.400} 0%, {core.brand-30.500} 100%)",
           "type": "color"
-        },
-        "border": {
-          "fill": {
-            "value": "{core.white.a0}",
-            "type": "color"
-          }
         }
       },
       "promo-code-button": {
@@ -3736,7 +3647,7 @@
         },
         "background": {
           "inactive": {
-            "value": "{core.white.a100}",
+            "value": "{semantic.background.surface}",
             "type": "color"
           },
           "active": {
@@ -3793,15 +3704,8 @@
     "timer": {
       "number-cell": {
         "fill": {
-          "light": {
-            "value": "{core.white.a100}",
-            "type": "color"
-          },
-          "popup": {
-            "value": "{core.white.a100}",
-            "type": "color",
-            "description": "AWI light bg MG dark"
-          }
+          "value": "{core.white.a100}",
+          "type": "color"
         }
       }
     },
@@ -3919,7 +3823,7 @@
       "thumb-providers": {
         "background": {
           "fill": {
-            "value": "{core.brand-60.50}",
+            "value": "{semantic.background.field}",
             "type": "color"
           },
           "border": {
@@ -3979,10 +3883,6 @@
     },
     "referal": {
       "step": {
-        "fill": {
-          "value": "{core.brand-30.25}",
-          "type": "color"
-        },
         "border": {
           "value": "{core.brand-30.a80}",
           "type": "color"
@@ -3990,13 +3890,13 @@
       },
       "inner-pafe": {
         "fill": {
-          "value": "{core.white.a100}",
+          "value": "{semantic.background.card-ghost}",
           "type": "color"
         }
       },
       "banner": {
         "fill": {
-          "value": "{core.white.a100}",
+          "value": "{semantic.background.contrast}",
           "type": "color"
         },
         "text": {
@@ -4020,7 +3920,7 @@
           }
         },
         "elipse-bg": {
-          "value": "{semantic.background.brand.primary.disabled}",
+          "value": "{core.brand-10.a25}",
           "type": "color"
         }
       },
@@ -4063,7 +3963,7 @@
         },
         "new": {
           "fill": {
-            "value": "{semantic.gradients.4}",
+            "value": "{semantic.status.error.bg.primary}",
             "type": "color"
           },
           "text": {
@@ -4078,10 +3978,6 @@
           },
           "border": {
             "value": "{semantic.border.accent}",
-            "type": "color"
-          },
-          "fill": {
-            "value": "{semantic.background.brand.secondary.default}",
             "type": "color"
           }
         },
@@ -4176,11 +4072,11 @@
         },
         "indicator": {
           "success": {
-            "value": "{core.validation.success.a10}",
+            "value": "{semantic.status.success.bg.secondary}",
             "type": "color"
           },
           "error": {
-            "value": "{core.validation.danger.a10}",
+            "value": "{semantic.status.error.bg.secondary}",
             "type": "color"
           },
           "progress": {
@@ -4190,11 +4086,11 @@
         },
         "inform": {
           "fill": {
-            "value": "{core.brand-60.a10}",
+            "value": "{semantic.status.info.bg.secondary}",
             "type": "color"
           },
           "border": {
-            "value": "{semantic.border.card}",
+            "value": "{semantic.status.info.border.primary}",
             "type": "color"
           }
         },
@@ -4221,12 +4117,6 @@
           "type": "color"
         }
       },
-      "balance": {
-        "fill": {
-          "value": "{core.brand-60.a5}",
-          "type": "color"
-        }
-      },
       "fill": {
         "value": "{semantic.background.4}",
         "type": "color"
@@ -4235,7 +4125,7 @@
     "status-icon": {
       "success": {
         "fill": {
-          "value": "linear-gradient(180deg, {core.validation.success.a10} 0%, {core.validation.success.a0} 100%)",
+          "value": "{semantic.status.success.bg.secondary}",
           "type": "color"
         }
       },
@@ -4245,13 +4135,13 @@
           "type": "color"
         },
         "fill": {
-          "value": "linear-gradient(180deg, {core.validation.danger.a10} 0%, {core.validation.danger.a0} 100%)",
+          "value": "{semantic.status.error.bg.secondary}",
           "type": "color"
         }
       },
       "warning": {
         "fill": {
-          "value": "linear-gradient(180deg, {core.validation.warning.a10} 0%, {core.validation.warning.a0} 100%)",
+          "value": "{semantic.status.warning.bg.secondary}",
           "type": "color"
         }
       }
@@ -4358,7 +4248,7 @@
     },
     "segment-control": {
       "fill": {
-        "value": "{core.brand-60.a10}",
+        "value": "{semantic.background.field}",
         "type": "color",
         "description": "Segment Control"
       },
@@ -4625,7 +4515,7 @@
       "tiket-number": {
         "fill": {
           "winning": {
-            "value": "{core.brand-30.a15}",
+            "value": "{semantic.background.accent.subtle}",
             "type": "color",
             "description": "Tiket"
           }
@@ -4664,7 +4554,7 @@
       },
       "prize": {
         "fill": {
-          "value": "{core.brand-60.a5}",
+          "value": "{semantic.background.plate}",
           "type": "color",
           "description": "status-inactive"
         }
@@ -4679,26 +4569,13 @@
     "news": {
       "card": {
         "fill": {
-          "value": "{core.white.a100}",
-          "type": "color",
-          "description": "status-inactive"
-        }
-      },
-      "banner": {
-        "fill": {
-          "value": "{core.brand-60.800}",
+          "value": "{semantic.background.slate-4}",
           "type": "color",
           "description": "status-inactive"
         }
       }
     },
     "shop": {
-      "banner": {
-        "fill": {
-          "value": "{core.brand-60.800}",
-          "type": "color"
-        }
-      },
       "card": {
         "border": {
           "default": {
@@ -4727,7 +4604,7 @@
       },
       "empty": {
         "fill": {
-          "value": "{core.white.a100}",
+          "value": "{semantic.background.surface}",
           "type": "color"
         },
         "fill-light": {
@@ -4741,10 +4618,6 @@
       },
       "show-more": {
         "normal": {
-          "fill": {
-            "value": "{core.white.a100}",
-            "type": "color"
-          },
           "border": {
             "value": "{core.brand-60.100}",
             "type": "color"
@@ -4754,11 +4627,9 @@
             "type": "color"
           }
         },
-        "smaller": {
-          "fill": {
-            "value": "{core.white.a100}",
-            "type": "color"
-          }
+        "fill": {
+          "value": "{core.white.a100}",
+          "type": "color"
         }
       }
     },
@@ -4779,7 +4650,7 @@
       },
       "badge": {
         "fill": {
-          "value": "{core.validation.danger.500}",
+          "value": "{semantic.status.error.bg.primary}",
           "type": "color"
         }
       },
@@ -4806,16 +4677,6 @@
         "type": "color"
       }
     },
-    "contextual": {
-      "error-pages": {
-        "slate": {
-          "fill": {
-            "value": "{semantic.background.slate-on-card}",
-            "type": "color"
-          }
-        }
-      }
-    },
     "welcome-bonus": {
       "progress": {
         "fill": {
@@ -4830,7 +4691,7 @@
         }
       },
       "background": {
-        "value": "{core.white.a100}",
+        "value": "{semantic.background.card-ghost}",
         "type": "color"
       }
     },
@@ -4882,10 +4743,6 @@
           },
           "fill-start": {
             "value": "{core.brand-30.50}",
-            "type": "color"
-          },
-          "fill-end": {
-            "value": "{semantic.background.brand.secondary.default}",
             "type": "color"
           }
         },
@@ -5570,24 +5427,6 @@
         "type": "color"
       },
       "brand": {
-        "primary": {
-          "default": {
-            "value": "{semantic.gradients.4}",
-            "type": "color"
-          },
-          "hover": {
-            "value": "{core.brand-10.600}",
-            "type": "color"
-          },
-          "active": {
-            "value": "{semantic.gradients.5}",
-            "type": "color"
-          },
-          "disabled": {
-            "value": "{core.brand-10.a25}",
-            "type": "color"
-          }
-        },
         "emphasizing": {
           "default": {
             "primary": {
@@ -5612,54 +5451,6 @@
               "type": "color",
               "description": "emphasizing"
             }
-          }
-        },
-        "secondary": {
-          "default": {
-            "value": "{core.brand-30.500}",
-            "type": "color"
-          }
-        },
-        "tertiary": {
-          "default": {
-            "value": "{core.white.a70}",
-            "type": "color"
-          },
-          "hover": {
-            "value": "{semantic.background.brand.tertiary.default}",
-            "type": "color"
-          },
-          "active": {
-            "value": "{semantic.background.brand.tertiary.default}",
-            "type": "color"
-          },
-          "disabled": {
-            "value": "{semantic.background.brand.tertiary.default}",
-            "type": "color"
-          }
-        },
-        "ghost-popup": {
-          "default": {
-            "value": "{semantic.background.brand.tertiary.default}",
-            "type": "color"
-          },
-          "hover": {
-            "value": "{semantic.background.brand.tertiary.hover}",
-            "type": "color"
-          },
-          "active": {
-            "value": "{semantic.background.brand.tertiary.active}",
-            "type": "color"
-          },
-          "disabled": {
-            "value": "{semantic.background.brand.tertiary.disabled}",
-            "type": "color"
-          }
-        },
-        "outlined-accent": {
-          "hover": {
-            "value": "{semantic.background.brand.tertiary.hover}",
-            "type": "color"
           }
         }
       },
@@ -5715,6 +5506,50 @@
       "card-ghost": {
         "value": "{core.white.a100}",
         "type": "color"
+      },
+      "accent": {
+        "default": {
+          "value": "{core.brand-30.500}",
+          "type": "color"
+        },
+        "hover": {
+          "value": "{core.brand-30.300}",
+          "type": "color"
+        },
+        "subtle": {
+          "value": "{core.brand-30.200}",
+          "type": "color",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "type": "alpha",
+                "value": "0.10",
+                "space": "lch"
+              }
+            }
+          }
+        }
+      },
+      "surface": {
+        "value": "{core.white.a100}",
+        "type": "color"
+      },
+      "surface-subtle": {
+        "value": "{core.white.a100}",
+        "type": "color"
+      },
+      "plate": {
+        "value": "{core.brand-60.300}",
+        "type": "color",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "type": "alpha",
+              "value": "0.05",
+              "space": "lch"
+            }
+          }
+        }
       }
     },
     "icon": {
@@ -5900,24 +5735,6 @@
           "description": "Темний текст на світлих плашках (тултіп, стікі-нотифікація, таймер)"
         }
       },
-      "danger": {
-        "static": {
-          "value": "{core.validation.danger.600}",
-          "type": "color"
-        }
-      },
-      "success": {
-        "static": {
-          "value": "{core.validation.success.600}",
-          "type": "color"
-        }
-      },
-      "warning": {
-        "static": {
-          "value": "{core.validation.warning.600}",
-          "type": "color"
-        }
-      },
       "banner-cart": {
         "primary": {
           "value": "{core.white.a100}",
@@ -6043,10 +5860,6 @@
         },
         "active": {
           "value": "{core.brand-30.100}",
-          "type": "color"
-        },
-        "validation": {
-          "value": "{core.validation.danger.500}",
           "type": "color"
         },
         "disabled": {
@@ -6229,6 +6042,19 @@
             "value": "{core.validation.warning.500}",
             "type": "color",
             "description": "emphasizing"
+          },
+          "secondary": {
+            "value": "{core.validation.warning.500}",
+            "type": "color",
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "0.3",
+                  "space": "lch"
+                }
+              }
+            }
           }
         }
       },
@@ -6264,6 +6090,19 @@
             "value": "{core.validation.success.500}",
             "type": "color",
             "description": "emphasizing"
+          },
+          "secondary": {
+            "value": "{core.validation.success.500}",
+            "type": "color",
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "0.3",
+                  "space": "lch"
+                }
+              }
+            }
           }
         }
       },
@@ -6277,10 +6116,19 @@
         "bg": {
           "secondary": {
             "value": "{core.validation.danger.500}",
-            "type": "color"
+            "type": "color",
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "0.1",
+                  "space": "lch"
+                }
+              }
+            }
           },
           "primary": {
-            "value": "{core.validation.danger.a10}",
+            "value": "{core.validation.danger.500}",
             "type": "color"
           }
         },
@@ -6294,6 +6142,19 @@
           "primary": {
             "value": "{core.validation.danger.500}",
             "type": "color"
+          },
+          "secondary": {
+            "value": "{core.validation.danger.500}",
+            "type": "color",
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "type": "alpha",
+                  "value": "0.3",
+                  "space": "lch"
+                }
+              }
+            }
           }
         }
       },
@@ -6329,7 +6190,7 @@
         },
         "icon": {
           "primary": {
-            "value": "{core.validation.info.600}",
+            "value": "{core.validation.info.500}",
             "type": "color"
           }
         },

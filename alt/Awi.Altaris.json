@@ -2163,14 +2163,6 @@
         }
       },
       "frame": {
-        "fill": {
-          "value": "{core.white.a8}",
-          "type": "color"
-        },
-        "scroll": {
-          "value": "{core.grey.800}",
-          "type": "color"
-        },
         "uploading-line": {
           "value": "{core.white.a60}",
           "type": "color"
@@ -6718,30 +6710,6 @@
       },
       "type": "typography",
       "description": "Story"
-    }
-  },
-  "profile": {
-    "verification": {
-      "item": {
-        "value": {
-          "fontFamily": "{main}",
-          "fontWeight": "{text.strong}",
-          "fontSize": "{font-size.main.lg}",
-          "lineHeight": "{line-height.main.sm}"
-        },
-        "type": "typography"
-      },
-      "loyalty_points": {
-        "sum": {
-          "value": {
-            "fontFamily": "{main}",
-            "fontWeight": "{text.stronger}",
-            "fontSize": "20px",
-            "lineHeight": "{line-height.main.sm}"
-          },
-          "type": "typography"
-        }
-      }
     }
   },
   "games": {

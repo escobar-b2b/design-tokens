@@ -940,12 +940,6 @@
       }
     },
     "verification": {
-      "frame": {
-        "fill": {
-          "value": "{core.brand-60.a10}",
-          "type": "color"
-        }
-      },
       "illustration": {
         "elements": {
           "primary": {
@@ -2503,21 +2497,6 @@
       },
       "type": "typography",
       "description": "Story"
-    }
-  },
-  "profile": {
-    "verification": {
-      "loyalty_points": {
-        "sum": {
-          "value": {
-            "fontFamily": "{main}",
-            "fontWeight": "{text.stronger}",
-            "fontSize": "{font-size.main.lg}",
-            "lineHeight": "{line-height.main.lg}"
-          },
-          "type": "typography"
-        }
-      }
     }
   },
   "games": {

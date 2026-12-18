@@ -2146,14 +2146,6 @@
         }
       },
       "frame": {
-        "fill": {
-          "value": "{core.white.a100}",
-          "type": "color"
-        },
-        "scroll": {
-          "value": "{core.grey.800}",
-          "type": "color"
-        },
         "uploading-line": {
           "value": "{core.grey.a30}",
           "type": "color"
@@ -6511,30 +6503,6 @@
       "menu-items": {
         "value": "{heading.sm}",
         "type": "typography"
-      }
-    }
-  },
-  "profile": {
-    "verification": {
-      "item": {
-        "value": {
-          "fontFamily": "{main}",
-          "fontWeight": "{text.strong}",
-          "fontSize": "{font-size.main.lg}",
-          "lineHeight": "{line-height.main.lg}"
-        },
-        "type": "typography"
-      },
-      "loyalty_points": {
-        "sum": {
-          "value": {
-            "fontFamily": "{main}",
-            "fontWeight": "{text.stronger}",
-            "fontSize": "20px",
-            "lineHeight": "{line-height.main.sm}"
-          },
-          "type": "typography"
-        }
       }
     }
   },

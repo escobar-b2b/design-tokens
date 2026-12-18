@@ -718,21 +718,6 @@
       ],
       "type": "boxShadow"
     },
-    "wheel": {
-      "popup": {
-        "general": {
-          "value": {
-            "x": "0px",
-            "y": "0px",
-            "blur": "{blur.500}",
-            "spread": "0px",
-            "color": "{core.brand-60.900a50}",
-            "type": "dropShadow"
-          },
-          "type": "boxShadow"
-        }
-      }
-    },
     "deals": {
       "promo-code-button": {
         "value": [
@@ -2596,16 +2581,6 @@
           "fontFamily": "{main}",
           "fontWeight": "{text.strong}",
           "fontSize": "{font-size.main.sm}",
-          "lineHeight": "{line-height.accent.sm}",
-          "letterSpacing": "0%"
-        },
-        "type": "typography"
-      },
-      "md": {
-        "value": {
-          "fontFamily": "{main}",
-          "fontWeight": "{text.strong}",
-          "fontSize": "{font-size.main.md}",
           "lineHeight": "{line-height.accent.sm}",
           "letterSpacing": "0%"
         },

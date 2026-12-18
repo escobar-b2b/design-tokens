@@ -1451,19 +1451,6 @@
       "type": "boxShadow"
     },
     "wheel": {
-      "popup": {
-        "general": {
-          "value": {
-            "x": "0px",
-            "y": "0px",
-            "blur": "{blur.400}",
-            "spread": "0px",
-            "color": "{core.white.a15}",
-            "type": "dropShadow"
-          },
-          "type": "boxShadow"
-        }
-      },
       "wheel": {
         "value": [
           {
@@ -1517,19 +1504,6 @@
             "blur": "{blur.500}",
             "spread": "0",
             "color": "{core.brand-30.500a60}",
-            "type": "dropShadow"
-          }
-        ],
-        "type": "boxShadow"
-      },
-      "badge": {
-        "value": [
-          {
-            "x": "0px",
-            "y": "0px",
-            "blur": "{blur.300}",
-            "spread": "0",
-            "color": "rgba(255, 242, 193, 0.50)",
             "type": "dropShadow"
           }
         ],
@@ -2120,43 +2094,11 @@
           }
         }
       },
-      "badge": {
-        "glow": {
-          "value": "{core.brand-30.100}",
-          "type": "color"
-        },
-        "light": {
-          "value": "linear-gradient(138deg, rgba(47, 47, 71, 0.00) 43%, rgba(255, 242, 193, 0.15) 54%, rgba(47, 47, 71, 0.00) 65%)",
-          "type": "color"
-        },
-        "border": {
-          "value": "{core.brand-30.100}",
-          "type": "color"
-        },
-        "fill": {
-          "value": "{semantic.background.5}",
-          "type": "color"
-        }
-      },
       "popup": {
-        "fill": {
-          "value": "{contextual.popup.fill}",
-          "type": "color"
-        },
         "multiplier": {
           "fill": {
             "active": {
               "value": "{core.white.a100}",
-              "type": "color"
-            }
-          },
-          "border": {
-            "normal": {
-              "value": "{core.white.a100}",
-              "type": "color"
-            },
-            "active": {
-              "value": "{core.white.a0}",
               "type": "color"
             }
           },
@@ -2168,10 +2110,6 @@
           },
           "border2": {
             "normal": {
-              "value": "{core.white.a0}",
-              "type": "color"
-            },
-            "active": {
               "value": "{core.white.a0}",
               "type": "color"
             }
@@ -6942,16 +6880,6 @@
           "fontFamily": "{main}",
           "fontWeight": "{text.strong}",
           "fontSize": "14px",
-          "lineHeight": "100%",
-          "letterSpacing": "0%"
-        },
-        "type": "typography"
-      },
-      "md": {
-        "value": {
-          "fontFamily": "{main}",
-          "fontWeight": "{text.strong}",
-          "fontSize": "16px",
           "lineHeight": "100%",
           "letterSpacing": "0%"
         },

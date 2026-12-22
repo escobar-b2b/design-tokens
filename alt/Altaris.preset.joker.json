@@ -382,124 +382,6 @@
       }
     }
   },
-  "border": {
-    "button": {
-      "primary": {
-        "hover": {
-          "value": {
-            "color": "{semantic.border.brand.primary.hover}",
-            "width": "{border-width.025}",
-            "style": "solid"
-          },
-          "type": "border"
-        }
-      },
-      "tertiary": {
-        "default": {
-          "value": {
-            "color": "{core.white.a0}",
-            "width": "{border-width.0}",
-            "style": "solid"
-          },
-          "type": "border"
-        },
-        "disabled": {
-          "value": {
-            "color": "{core.white.a0}",
-            "width": "{border-width.025}",
-            "style": "solid"
-          },
-          "type": "border"
-        },
-        "hover": {
-          "value": {
-            "color": "{core.white.a0}",
-            "width": "{border-width.025}",
-            "style": "solid"
-          },
-          "type": "border"
-        },
-        "active": {
-          "value": {
-            "color": "{core.white.a0}",
-            "width": "{border-width.025}",
-            "style": "solid"
-          },
-          "type": "border"
-        }
-      },
-      "secondary": {
-        "default": {
-          "value": {
-            "color": "{core.white.a0}",
-            "width": "{border-width.025}",
-            "style": "solid"
-          },
-          "type": "border"
-        },
-        "disabled": {
-          "value": {
-            "color": "{core.white.a0}",
-            "width": "{border-width.025}",
-            "style": "solid"
-          },
-          "type": "border"
-        },
-        "hover": {
-          "value": {
-            "color": "{core.white.a0}",
-            "width": "{border-width.025}",
-            "style": "solid"
-          },
-          "type": "border"
-        },
-        "active": {
-          "value": {
-            "color": "{core.white.a0}",
-            "width": "{border-width.025}",
-            "style": "solid"
-          },
-          "type": "border"
-        }
-      }
-    },
-    "input": {
-      "active": {
-        "value": {
-          "color": "{contextual.input.border-color.active}",
-          "width": "{border-width.025}",
-          "style": "solid"
-        },
-        "type": "border"
-      },
-      "disabled": {
-        "value": {
-          "color": "{core.white.a5}",
-          "width": "{border-width.025}",
-          "style": "solid"
-        },
-        "type": "border"
-      }
-    },
-    "popup": {
-      "general": {
-        "value": {
-          "color": "{core.white.a0}",
-          "width": "{border-width.025}",
-          "style": "solid"
-        },
-        "type": "border"
-      }
-    },
-    "devider2": {
-      "value": {
-        "color": "{core.white.a10}",
-        "width": "{border-width.025}",
-        "style": "solid"
-      },
-      "type": "border"
-    }
-  },
   "shadow": {
     "icon-graphic": {
       "slate-1": {
@@ -773,6 +655,10 @@
           "active": {
             "value": "linear-gradient(0deg, #85111E 0%, #FF5344 100%)",
             "type": "color"
+          },
+          "default": {
+            "value": "linear-gradient(0deg, #85111E 0%, #FF5344 100%)",
+            "type": "color"
           }
         }
       },
@@ -804,12 +690,48 @@
             "value": "{core.white.a100}",
             "type": "color"
           }
+        },
+        "border-color": {
+          "default": {
+            "value": "{semantic.border.transparent}",
+            "type": "color"
+          },
+          "hover": {
+            "value": "{semantic.border.transparent}",
+            "type": "color"
+          },
+          "active": {
+            "value": "{semantic.border.transparent}",
+            "type": "color"
+          },
+          "disabled": {
+            "value": "{semantic.border.transparent}",
+            "type": "color"
+          }
         }
       },
       "secondary": {
         "fill": {
           "active": {
             "value": "{contextual.button.secondary.fill.hover}",
+            "type": "color"
+          }
+        },
+        "border-color": {
+          "default": {
+            "value": "{core.brand-30.500}",
+            "type": "color"
+          },
+          "hover": {
+            "value": "{core.brand-30.300}",
+            "type": "color"
+          },
+          "active": {
+            "value": "{core.brand-30.600}",
+            "type": "color"
+          },
+          "disabled": {
+            "value": "{core.brand-30.700a70}",
             "type": "color"
           }
         }
@@ -840,6 +762,24 @@
           },
           "hover": {
             "value": "{core.white.a30}",
+            "type": "color"
+          }
+        },
+        "border-color": {
+          "default": {
+            "value": "{semantic.border.transparent}",
+            "type": "color"
+          },
+          "hover": {
+            "value": "{semantic.border.transparent}",
+            "type": "color"
+          },
+          "active": {
+            "value": "{semantic.border.transparent}",
+            "type": "color"
+          },
+          "disabled": {
+            "value": "{semantic.border.transparent}",
             "type": "color"
           }
         }
@@ -971,14 +911,6 @@
             "type": "color"
           }
         }
-      },
-      "first-block": {
-        "border": {
-          "secondary": {
-            "value": "{core.brand-60.a15}",
-            "type": "color"
-          }
-        }
       }
     },
     "mobile-application": {
@@ -1085,16 +1017,6 @@
         }
       }
     },
-    "filter&sort": {
-      "hidden": {
-        "border": {
-          "active": {
-            "value": "{core.brand-60.400}",
-            "type": "color"
-          }
-        }
-      }
-    },
     "input": {
       "text": {
         "placeholder": {
@@ -1106,6 +1028,12 @@
             "value": "{core.white.a100}",
             "type": "color"
           }
+        }
+      },
+      "border-color": {
+        "disabled": {
+          "value": "{core.white.a5}",
+          "type": "color"
         }
       }
     },
@@ -1793,84 +1721,7 @@
       }
     },
     "border": {
-      "brand": {
-        "primary": {
-          "default": {
-            "value": "linear-gradient(0deg, #85111E 0%, #FF5344 100%)",
-            "type": "color"
-          },
-          "hover": {
-            "value": "linear-gradient(180deg, #FF7B6F 0%, #891D29 100%)",
-            "type": "color"
-          },
-          "active": {
-            "value": "linear-gradient(180deg, #E51126 0%, #A1003D 100%)",
-            "type": "color"
-          }
-        },
-        "secondary": {
-          "default": {
-            "value": "{core.brand-30.500}",
-            "type": "color"
-          },
-          "hover": {
-            "value": "{core.brand-30.300}",
-            "type": "color"
-          },
-          "active": {
-            "value": "{core.brand-30.600}",
-            "type": "color"
-          },
-          "disabled": {
-            "value": "{core.brand-30.700a70}",
-            "type": "color"
-          }
-        },
-        "tertiary": {
-          "default": {
-            "value": "{core.white.a0}",
-            "type": "color"
-          },
-          "hover": {
-            "value": "{core.white.a0}",
-            "type": "color"
-          },
-          "active": {
-            "value": "{core.white.a0}",
-            "type": "color"
-          },
-          "disabled": {
-            "value": "{core.white.a0}",
-            "type": "color"
-          }
-        }
-      },
-      "active": {
-        "element": {
-          "value": "linear-gradient(311deg, {semantic.border.active.element-1} , {semantic.border.active.element-2} , {semantic.border.accent} 93%)",
-          "type": "color"
-        },
-        "element-1": {
-          "value": "{core.brand-60.900}",
-          "type": "color",
-          "description": "Используется для формирования градиента, при для вомоджной последующей кастомизации был запрос разделить этот градиент, создав дополнительный уровень токенов, который потом подвязывается алиасом к токену(формирует его) semantic.border.active.element"
-        }
-      },
-      "static": {
-        "hover": {
-          "value": "{core.brand-60.100}",
-          "type": "color"
-        },
-        "active": {
-          "value": "{core.brand-60.400}",
-          "type": "color"
-        }
-      },
       "default": {
-        "default": {
-          "value": "{core.white.a10}",
-          "type": "color"
-        },
         "accent": {
           "value": "{core.brand-60.400}",
           "type": "color"
@@ -1882,6 +1733,22 @@
       },
       "highlight": {
         "value": "{core.brand-60.400}",
+        "type": "color"
+      },
+      "card": {
+        "value": "{core.white.a10}",
+        "type": "color"
+      },
+      "hover": {
+        "value": "{core.brand-60.100}",
+        "type": "color"
+      },
+      "active": {
+        "value": "{core.brand-60.400}",
+        "type": "color"
+      },
+      "gradient": {
+        "value": "linear-gradient(311deg, {core.brand-60.900} , {core.white.a40} , {semantic.border.accent} 93%)",
         "type": "color"
       }
     },

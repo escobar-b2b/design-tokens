@@ -1762,6 +1762,12 @@
           "value": "{core.brand-60.400}",
           "type": "color"
         }
+      },
+      "divider": {
+        "tertiary": {
+          "value": "{core.white.a10}",
+          "type": "color"
+        }
       }
     },
     "link": {

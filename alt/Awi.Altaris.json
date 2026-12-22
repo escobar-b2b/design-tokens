@@ -5185,6 +5185,10 @@
         "secondary": {
           "value": "{core.brand-60.a30}",
           "type": "color"
+        },
+        "tertiary": {
+          "value": "{core.brand-60.a30}",
+          "type": "color"
         }
       },
       "control": {

@@ -877,6 +877,12 @@
           "value": "{core.white.a0}",
           "type": "color"
         }
+      },
+      "border": {
+        "inner-2": {
+          "value": "{core.brand-60.800}",
+          "type": "color"
+        }
       }
     },
     "verification": {
@@ -958,10 +964,6 @@
       }
     },
     "notifications": {
-      "border": {
-        "value": "{core.white.a10}",
-        "type": "color"
-      },
       "text": {
         "secondary": {
           "value": "{core.brand-60.200}",
@@ -1150,10 +1152,6 @@
             "type": "color"
           }
         }
-      },
-      "border": {
-        "value": "{core.brand-60.400}",
-        "type": "color"
       }
     },
     "deals": {
@@ -1411,10 +1409,6 @@
           "type": "color"
         }
       },
-      "border": {
-        "value": "{core.brand-60.400}",
-        "type": "color"
-      },
       "bottom-fill": {
         "value": "{core.brand-60.700}",
         "type": "color"
@@ -1441,10 +1435,6 @@
         "fill": {
           "value": "{core.brand-60.a30}",
           "type": "color"
-        },
-        "border": {
-          "value": "{core.brand-60.500}",
-          "type": "color"
         }
       },
       "slate": {
@@ -1466,10 +1456,6 @@
           "value": "{core.white.a10}",
           "type": "color"
         }
-      },
-      "border": {
-        "value": "{core.white.a0}",
-        "type": "color"
       }
     },
     "overlay": {
@@ -1556,6 +1542,14 @@
       "background-gradient-top": {
         "value": "linear-gradient(180deg, {core.brand-60.a30} 0%, {core.grey.a20} 46%)",
         "type": "color"
+      }
+    },
+    "referal": {
+      "step": {
+        "line": {
+          "value": "{core.white.a100}",
+          "type": "color"
+        }
       }
     }
   },
@@ -1721,35 +1715,53 @@
       }
     },
     "border": {
-      "default": {
+      "card": {
+        "default": {
+          "value": "{core.white.a10}",
+          "type": "color"
+        },
+        "highlight": {
+          "value": "{core.brand-60.400}",
+          "type": "color"
+        },
+        "active": {
+          "value": "{core.brand-60.400}",
+          "type": "color"
+        },
+        "gradient": {
+          "value": "linear-gradient(311deg, {core.brand-60.900} , {core.white.a40} , {semantic.border.card.accent} 93%)",
+          "type": "color"
+        }
+      },
+      "popup": {
+        "default": {
+          "value": "{core.white.a0}",
+          "type": "color"
+        },
+        "dropdown": {
+          "value": "{core.brand-60.400}",
+          "type": "color"
+        },
         "accent": {
+          "value": "{core.brand-60.500}",
+          "type": "color"
+        }
+      },
+      "control": {
+        "hover": {
+          "value": "{core.brand-60.100}",
+          "type": "color"
+        },
+        "active": {
           "value": "{core.brand-60.400}",
           "type": "color"
         }
       },
       "progress": {
-        "value": "{core.brand-60.400}",
-        "type": "color"
-      },
-      "highlight": {
-        "value": "{core.brand-60.400}",
-        "type": "color"
-      },
-      "card": {
-        "value": "{core.white.a10}",
-        "type": "color"
-      },
-      "hover": {
-        "value": "{core.brand-60.100}",
-        "type": "color"
-      },
-      "active": {
-        "value": "{core.brand-60.400}",
-        "type": "color"
-      },
-      "gradient": {
-        "value": "linear-gradient(311deg, {core.brand-60.900} , {core.white.a40} , {semantic.border.accent} 93%)",
-        "type": "color"
+        "active": {
+          "value": "{core.brand-60.400}",
+          "type": "color"
+        }
       }
     },
     "link": {

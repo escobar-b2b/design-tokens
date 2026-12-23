@@ -1875,22 +1875,6 @@
       }
     },
     "up-button": {
-      "fill": {
-        "standard": {
-          "value": "{semantic.background.6}",
-          "type": "color"
-        }
-      },
-      "progress": {
-        "fill": {
-          "value": "{semantic.background.accent.subtle}",
-          "type": "color"
-        },
-        "step": {
-          "value": "{semantic.background.brand.emphasizing.default.primary}",
-          "type": "color"
-        }
-      },
       "icon": {
         "standard": {
           "value": "{semantic.icon.default.primary}",
@@ -1910,21 +1894,9 @@
         }
       }
     },
-    "hall-of-fame": {
-      "player-number": {
-        "fill": {
-          "value": "{semantic.background.plate}",
-          "type": "color"
-        }
-      }
-    },
     "achivments": {
       "status": {
         "fill": {
-          "done": {
-            "value": "{semantic.background.brand.emphasizing.default.secondary}",
-            "type": "color"
-          },
           "activation": {
             "value": "{core.brand-60.a30}",
             "type": "color"
@@ -1973,10 +1945,6 @@
             "received": {
               "value": "{core.white.a100}",
               "type": "color"
-            },
-            "progress": {
-              "value": "{semantic.background.surface-subtle}",
-              "type": "color"
             }
           },
           "border": {
@@ -2012,10 +1980,6 @@
     },
     "mobile-application": {
       "reviews": {
-        "fill": {
-          "value": "{semantic.background.field}",
-          "type": "color"
-        },
         "border": {
           "value": "{core.brand-30.100}",
           "type": "color"
@@ -2122,19 +2086,7 @@
         }
       }
     },
-    "messages": {
-      "bottom": {
-        "fill": {
-          "value": "{semantic.background.surface}",
-          "type": "color"
-        }
-      }
-    },
     "notifications": {
-      "fill": {
-        "value": "{semantic.background.surface}",
-        "type": "color"
-      },
       "popover-action": {
         "fill": {
           "value": "{semantic.gradients.3}",
@@ -2248,28 +2200,6 @@
           "value": "{core.brand-60.a15}",
           "type": "color",
           "description": "Lootboxes"
-        },
-        "fill": {
-          "default": {
-            "value": "{core.white.a100}",
-            "type": "color",
-            "description": "Lootboxes"
-          }
-        }
-      },
-      "steps": {
-        "line": {
-          "default": {
-            "value": "{core.brand-30.a15}",
-            "type": "color",
-            "description": "Lootboxes"
-          }
-        }
-      },
-      "model-overview": {
-        "background": {
-          "value": "{semantic.background.surface-subtle}",
-          "type": "color"
         }
       }
     },
@@ -2290,10 +2220,6 @@
     },
     "cashbox": {
       "bonus": {
-        "fill": {
-          "value": "{semantic.background.surface}",
-          "type": "color"
-        },
         "elipse": {
           "value": "{core.brand-60.a25}",
           "type": "color"
@@ -2338,10 +2264,6 @@
       "fill": {
         "value": "{core.white.a30}",
         "type": "color"
-      },
-      "step": {
-        "value": "{core.brand-30.500}",
-        "type": "color"
       }
     },
     "profile": {
@@ -2380,18 +2302,6 @@
             "value": "{core.brand-60.300a8}",
             "type": "color",
             "description": "contextual.profile.loyalty_points.fill"
-          }
-        }
-      },
-      "status": {
-        "fill": {
-          "success": {
-            "value": "{semantic.status.success.bg.primary}",
-            "type": "color"
-          },
-          "error-2": {
-            "value": "{semantic.status.error.bg.primary}",
-            "type": "color"
           }
         }
       },
@@ -2459,14 +2369,6 @@
         }
       }
     },
-    "accordion": {
-      "fill": {
-        "1": {
-          "value": "{semantic.background.field}",
-          "type": "color"
-        }
-      }
-    },
     "progress": {
       "circle": {
         "border": {
@@ -2490,10 +2392,6 @@
       }
     },
     "table": {
-      "fill": {
-        "value": "{core.white.a100}",
-        "type": "color"
-      },
       "header": {
         "value": "{core.brand-30.25}",
         "type": "color"
@@ -2505,18 +2403,10 @@
           "value": "{core.brand-60.500a12}",
           "type": "color"
         },
-        "active": {
-          "value": "{semantic.background.brand.emphasizing.default.primary}",
-          "type": "color"
-        },
         "small": {
           "value": "{semantic.icon.default.primary}",
           "type": "color"
         }
-      },
-      "slate1": {
-        "value": "{core.white.a100}",
-        "type": "color"
       }
     },
     "progressbar": {
@@ -2589,12 +2479,6 @@
         }
       }
     },
-    "content": {
-      "fill": {
-        "value": "{semantic.background.card-ghost}",
-        "type": "color"
-      }
-    },
     "chips": {
       "popup": {
         "border": {
@@ -2609,12 +2493,6 @@
             "description": "Chips"
           }
         }
-      }
-    },
-    "toast-notifications": {
-      "fill": {
-        "value": "{semantic.background.contrast}",
-        "type": "color"
       }
     },
     "input": {
@@ -2871,10 +2749,6 @@
         }
       },
       "notification": {
-        "fill1": {
-          "value": "{semantic.status.error.bg.primary}",
-          "type": "color"
-        },
         "text": {
           "value": "{core.brand-10.50}",
           "type": "color"
@@ -2986,10 +2860,6 @@
     "dropdown-menu": {
       "item": {
         "fill": {
-          "default": {
-            "value": "{semantic.background.field}",
-            "type": "color"
-          },
           "selected": {
             "value": "{core.brand-30.a25}",
             "type": "color"
@@ -2998,15 +2868,7 @@
             "value": "{core.brand-60.a10}",
             "type": "color"
           }
-        },
-        "selected-indicator": {
-          "value": "{core.brand-30.500}",
-          "type": "color"
         }
-      },
-      "fill": {
-        "value": "{semantic.background.field}",
-        "type": "color"
       }
     },
     "scroll": {
@@ -3028,10 +2890,6 @@
         "static": {
           "fill": {
             "value": "{core.white.a25}",
-            "type": "color"
-          },
-          "dot": {
-            "value": "{core.white.a100}",
             "type": "color"
           }
         },
@@ -3078,10 +2936,6 @@
           }
         },
         "background": {
-          "inactive": {
-            "value": "{semantic.background.surface}",
-            "type": "color"
-          },
           "active": {
             "value": "{core.white.a100}",
             "type": "color"
@@ -3250,10 +3104,6 @@
       },
       "thumb-providers": {
         "background": {
-          "fill": {
-            "value": "{semantic.background.field}",
-            "type": "color"
-          },
           "border": {
             "value": "{core.brand-60.a10}",
             "type": "color"
@@ -3320,17 +3170,7 @@
           "type": "color"
         }
       },
-      "inner-pafe": {
-        "fill": {
-          "value": "{semantic.background.card-ghost}",
-          "type": "color"
-        }
-      },
       "banner": {
-        "fill": {
-          "value": "{semantic.background.contrast}",
-          "type": "color"
-        },
         "text": {
           "accent": {
             "value": "{core.brand-30.500}",
@@ -3341,20 +3181,10 @@
     },
     "menu": {
       "banner": {
-        "text-accent": {
-          "fill": {
-            "value": "{semantic.background.contrast}",
-            "type": "color"
-          }
-        },
         "elipse-bg": {
           "value": "{core.brand-10.a25}",
           "type": "color"
         }
-      },
-      "fill-v2": {
-        "value": "{semantic.background.5}",
-        "type": "color"
       },
       "text": {
         "secondary": {
@@ -3390,10 +3220,6 @@
           }
         },
         "new": {
-          "fill": {
-            "value": "{semantic.status.error.bg.primary}",
-            "type": "color"
-          },
           "text": {
             "value": "{core.white.a100}",
             "type": "color"
@@ -3428,10 +3254,6 @@
         "elipse": {
           "hover": {
             "value": "{core.white.a0}",
-            "type": "color"
-          },
-          "active": {
-            "value": "{semantic.background.transparent}",
             "type": "color"
           }
         },
@@ -3495,22 +3317,8 @@
           "type": "color"
         },
         "indicator": {
-          "success": {
-            "value": "{semantic.status.success.bg.secondary}",
-            "type": "color"
-          },
-          "error": {
-            "value": "{semantic.status.error.bg.secondary}",
-            "type": "color"
-          },
           "progress": {
             "value": "{core.brand-60.a10}",
-            "type": "color"
-          }
-        },
-        "inform": {
-          "fill": {
-            "value": "{semantic.status.info.bg.secondary}",
             "type": "color"
           }
         },
@@ -3579,16 +3387,12 @@
           }
         },
         "fill": {
-          "default": {
-            "value": "{semantic.background.transparent}",
-            "type": "color"
-          },
           "hover": {
             "value": "{core.brand-30.100}",
             "type": "color"
           },
           "disabled": {
-            "value": "{contextual.datepicker.item.fill.default}",
+            "value": "{semantic.background.transparent}",
             "type": "color"
           },
           "selected": {
@@ -3617,10 +3421,6 @@
           "type": "color"
         }
       },
-      "fill": {
-        "value": "{semantic.background.field}",
-        "type": "color"
-      },
       "bottom-fill": {
         "value": "{core.white.a8}",
         "type": "color"
@@ -3639,10 +3439,6 @@
       }
     },
     "tooltip": {
-      "fill": {
-        "value": "{semantic.background.contrast}",
-        "type": "color"
-      },
       "text": {
         "secondary": {
           "value": "{semantic.text.default.secondary}",
@@ -3651,11 +3447,6 @@
       }
     },
     "segment-control": {
-      "fill": {
-        "value": "{semantic.background.field}",
-        "type": "color",
-        "description": "Segment Control"
-      },
       "item": {
         "fill": {
           "active": {
@@ -3722,12 +3513,6 @@
       "type": "color"
     },
     "footer": {
-      "elipse": {
-        "fill": {
-          "value": "{semantic.background.transparent}",
-          "type": "color"
-        }
-      },
       "social": {
         "fill": {
           "value": "{core.brand-60.50}",
@@ -3773,7 +3558,7 @@
         },
         "number": {
           "fill2": {
-            "value": "{contextual.tab-bar.badge.fill}",
+            "value": "{semantic.status.error.bg.primary}",
             "type": "color"
           }
         }
@@ -3863,15 +3648,6 @@
           }
         }
       },
-      "tiket-number": {
-        "fill": {
-          "winning": {
-            "value": "{semantic.background.accent.subtle}",
-            "type": "color",
-            "description": "Tiket"
-          }
-        }
-      },
       "tabs": {
         "item": {
           "fill": {
@@ -3896,26 +3672,10 @@
           }
         }
       },
-      "prize": {
-        "fill": {
-          "value": "{semantic.background.plate}",
-          "type": "color",
-          "description": "status-inactive"
-        }
-      },
       "provider-label": {
         "default": {
           "value": "{core.grey.a30}",
           "type": "color"
-        }
-      }
-    },
-    "news": {
-      "card": {
-        "fill": {
-          "value": "{semantic.background.slate-4}",
-          "type": "color",
-          "description": "status-inactive"
         }
       }
     },
@@ -3937,10 +3697,6 @@
         }
       },
       "empty": {
-        "fill": {
-          "value": "{semantic.background.surface}",
-          "type": "color"
-        },
         "fill-light": {
           "value": "{core.brand-60.50}",
           "type": "color"
@@ -3982,12 +3738,6 @@
           "type": "color"
         }
       },
-      "badge": {
-        "fill": {
-          "value": "{semantic.status.error.bg.primary}",
-          "type": "color"
-        }
-      },
       "icon": {
         "default": {
           "value": "{core.brand-60.300}",
@@ -3997,12 +3747,6 @@
           "value": "{semantic.icon.banner-cart.accent}",
           "type": "color"
         }
-      }
-    },
-    "sticky-notifications": {
-      "fill": {
-        "value": "{semantic.background.contrast}",
-        "type": "color"
       }
     },
     "error-pages": {
@@ -4023,10 +3767,6 @@
             "type": "color"
           }
         }
-      },
-      "background": {
-        "value": "{semantic.background.card-ghost}",
-        "type": "color"
       },
       "text-divider": {
         "value": "{core.brand-60.800}",

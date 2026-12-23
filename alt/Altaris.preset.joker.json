@@ -1555,20 +1555,10 @@
   },
   "semantic": {
     "background": {
-      "1": {
-        "value": "#1C1548",
-        "type": "color",
-        "description": "basic.sand 900"
-      },
       "2": {
         "value": "{core.brand-60.800}",
         "type": "color",
         "description": "basic.replaceable.sand 1100"
-      },
-      "3": {
-        "value": "#3D3B4F",
-        "type": "color",
-        "description": "+gradient.yellow 50"
       },
       "4": {
         "value": "{core.brand-60.900}",
@@ -1655,11 +1645,6 @@
         "value": "linear-gradient(180deg, rgba(245, 190, 61, 0.00) 0%, #F3BC3F 100%), linear-gradient(180deg, #FED234 0%, rgba(243, 192, 73, 0.00) 100%)",
         "type": "color",
         "description": "gradients.Border button"
-      },
-      "7": {
-        "value": "rgba(40, 40, 51, 0.85)",
-        "type": "color",
-        "description": "gradients.Brown"
       },
       "9": {
         "value": "{core.brand-60.700a50}",
@@ -2183,18 +2168,6 @@
         "letterSpacing": "3%"
       },
       "type": "typography"
-    },
-    "error-payments": {
-      "value": {
-        "fontFamily": "{accent}",
-        "fontWeight": "{Extrabold}",
-        "fontSize": "{font-size.accent.sm}",
-        "lineHeight": "{line-height.main.sm}",
-        "textCase": "{text-case.uppercase}",
-        "letterSpacing": "2%"
-      },
-      "type": "typography",
-      "description": "Error payments"
     }
   },
   "blur": {
@@ -3664,11 +3637,6 @@
         "value": "#FFC94B",
         "type": "color",
         "description": "vip"
-      },
-      "pending": {
-        "value": "#E5A704",
-        "type": "color",
-        "description": "pending"
       }
     },
     "brand-preset": {

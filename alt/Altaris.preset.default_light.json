@@ -1915,11 +1915,6 @@
             }
           }
         }
-      },
-      "pending": {
-        "value": "#E5BF00",
-        "type": "color",
-        "description": "pending"
       }
     },
     "brand-preset": {
